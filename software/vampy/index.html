@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head><script>document.documentElement.className+=" js"</script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VamPy: Vamp Plugins in Python · George Fazekas</title>
+<meta name="description" content="A wrapper plugin that lets Vamp audio analysis plugins be written in Python and used in any Vamp host, such as Sonic Visualiser.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="/images/favicon-venn-180.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/theme/assets/css/main.css?v=1797068351">
+<script defer src="/theme/assets/js/main.js?v=1797068351"></script>
+</head>
+<body class="layout-page page-software-vampy" data-base="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="/"><span class="brand-mark">◐</span><span class="brand-text"><span class="brand-name">George Fazekas</span><span class="brand-lab">Semantic Audio Lab</span></span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main"><div class="nav-item">
+        <a href="/"><span class="home-icon" aria-hidden="true">⌂</span> Home</a></div><div class="nav-item has-menu">
+        <a href="/research/">Research</a><div class="menu"><div class="menu-col"><p class="side-title">Research areas</p><div class="menu-links"><a href="/research/semantic-audio/">Semantic Audio</a><a href="/research/generative-music/">Generative Music</a><a href="/research/assistive-music-making/">Assistive Music Making</a><a href="/research/neural-audio/">Neural Audio and Signal Processing</a><a href="/research/music-mood/">Music and Mood</a><a href="/research/ontology/">Ontologies and Knowledge Representation</a></div></div><div class="menu-col"><p class="side-title">Activities</p><div class="menu-links"><a href="/research/partnerships/">Industry Partnerships</a><a href="/research/service/">Service and Conference Organisation</a><a href="/research/conferences/">Talks and Panels</a><a href="/research/awards/">Awards and Prizes</a><a href="/research/phd-topics/">PhD Topics and Funding</a><a href="/people/">People</a></div></div><div class="menu-col"><p class="side-title">Projects</p><div class="menu-links"><a href="/research/projects/raeng-fellowship/">Knowledge-driven Deep Learning for Music Informatics</a><a href="/research/projects/aim-cdt/">AIM CDT</a><a href="/research/projects/smart-eq/">Smart EQ</a><a href="/research/projects/controllable-music-generation/">Controllable Music Generation</a><a href="/research/projects/beyond-supervised-learning/">Beyond Supervised Learning</a><a href="/research/projects/assistive-loop-generation/">Assistive Loop Generation</a><a href="/research/projects/intelligent-audio-editing/">Intelligent Audio Editing</a><a href="/research/projects/smart-channel-strip/">Smart Channel Strip</a></div><a class="menu-more" href="/research/#projects">All projects →</a></div></div></div><div class="nav-item">
+        <a href="/teaching/">Teaching</a></div><div class="nav-item">
+        <a href="/people/">People</a></div><div class="nav-item has-menu">
+        <a href="/software/" class="active" aria-current="page">Resources</a><div class="menu"><div class="menu-col"><p class="side-title">Software</p><div class="menu-links"><a href="/software/sv-in-the-daw/">Sonic Visualiser in the DAW</a><a href="/software/moodplay/">Moodplay</a><a href="/software/moodconductor/">MoodConductor</a><a href="/software/sawa/">SAWA Framework</a><a href="/software/sawa-fe/">SAWA Feature Extractor</a><a href="/software/sawa-rec/">SAWA Recommender</a><a href="/software/tempest/">SAWA TempEst</a><a href="/software/semanticompressor/">SemantiCompressor</a><a href="/software/vampy/" class="active" aria-current="page">VamPy: Vamp Plugins in Python</a><a href="/software/">Software overview</a></div></div><div class="menu-col"><p class="side-title">Datasets</p><div class="menu-links"><a href="/datasets/#wasabi-similarity" class="anchor">WASABI similarity graphs</a><a href="/datasets/#functional-episodes" class="anchor">Functional Episodes</a><a href="/datasets/#diffvox" class="anchor">DiffVox presets</a><a href="/datasets/#fme-24" class="anchor">FME-24</a><a href="/datasets/#muchomusic" class="anchor">MuChoMusic</a><a href="/datasets/#jazzvar" class="anchor">JAZZVAR</a><a href="/datasets/#song-describer" class="anchor">Song Describer</a><a href="/datasets/#gender-coded-sound" class="anchor">Gender-coded sound</a><a href="/datasets/">All datasets</a></div></div><div class="menu-col"><p class="side-title">Ontologies</p><div class="menu-links"><a href="/ontologies/#music-ontology" class="anchor">Music Ontology</a><a href="/ontologies/#audiocommons" class="anchor">AudioCommons Ontology</a><a href="/ontologies/#studio" class="anchor">Studio Ontology</a><a href="/ontologies/#multitrack" class="anchor">Multitrack Ontology</a><a href="/ontologies/#temperament" class="anchor">Temperament Ontology</a><a href="/ontologies/#audio-features" class="anchor">Audio Features Ontology</a><a href="/ontologies/#audio-effects" class="anchor">Audio Effects Ontology (AUFX-O)</a><a href="/ontologies/#calma" class="anchor">CALMA Vocabulary</a><a href="/ontologies/#mobile-audio" class="anchor">Mobile Audio Ontology</a><a href="/ontologies/#instrument-taxonomies" class="anchor">Musical Instrument Taxonomies</a><a href="/ontologies/">All ontologies</a></div></div></div></div><div class="nav-item">
+        <a href="/publications/">Publications</a></div><div class="nav-item">
+        <a href="/news/">News</a></div><div class="nav-item">
+        <a href="/about/">About</a></div></nav>
+  </div>
+</header>
+
+<div id="main"><div class="wrap page-grid with-side"><aside class="sidenav" aria-label="Section menu"><div class="side-block">
+    <p class="side-title">Resources</p>
+    <div class="side-links"><a href="/software/" data-inplace>Overview</a></div>
+  </div><div class="side-block">
+    <p class="side-title">Software Tools</p>
+    <div class="side-links"><a href="/software/sv-in-the-daw/" data-inplace>Sonic Visualiser in the DAW</a><a href="/software/moodplay/" data-inplace>Moodplay</a><a href="/software/moodconductor/" data-inplace>MoodConductor</a><a href="/software/sawa/" data-inplace>SAWA Framework</a><a href="/software/sawa-fe/" data-inplace>SAWA Feature Extractor</a><a href="/software/sawa-rec/" data-inplace>SAWA Recommender</a><a href="/software/tempest/" data-inplace>SAWA TempEst</a><a href="/software/semanticompressor/" data-inplace>SemantiCompressor</a><a href="/software/vampy/" data-inplace class="active" aria-current="page">VamPy: Vamp Plugins in Python</a></div>
+  </div><div class="side-block">
+    <p class="side-title">Datasets</p>
+    <div class="side-links"><a href="/datasets/" data-inplace>All datasets</a></div>
+  </div><div class="side-block">
+    <p class="side-title">Ontologies</p>
+    <div class="side-links"><a href="/ontologies/" data-inplace>All ontologies</a></div>
+  </div><div class="side-block">
+    <p class="side-title">Elsewhere</p>
+    <div class="side-links"><a href="https://grateful-dead-live.github.io/" class="ext" target="_blank" rel="noopener">Grateful Dead Live</a><a href="https://sonicvisualiser.org/" class="ext" target="_blank" rel="noopener">Sonic Visualiser</a><a href="https://sonicvisualiser.org/platform#daw" class="ext" target="_blank" rel="noopener">Sonic Visualiser DAW plugins (ARA)</a><a href="https://www.sonicvisualiser.org/tony/" class="ext" target="_blank" rel="noopener">Tony</a></div>
+  </div></aside>
+<main id="content" class="prose"><p class="crumbs"><a href="/">Home</a> / <a href="/software/">Resources</a></p><h1>VamPy: Vamp Plugins in Python</h1><p>I developed VamPy during my PhD because I wanted to prototype audio analysis algorithms in Python and still use them in tools like Sonic Visualiser (it was later maintained by Chris Cannam). It is a wrapper plugin that lets you write <a href="https://vamp-plugins.org/" class="ext" target="_blank" rel="noopener">Vamp</a> audio analysis plugins in Python and use them in any Vamp host. It provides a (nearly) complete implementation of the Vamp plugin API, so efficient plugins can be written quickly while taking advantage of Python’s scientific libraries.</p>
+
+<p class="btns"><a class="ext btn" href="https://github.com/vamp-plugins/vampy" target="_blank" rel="noopener">VamPy source code on GitHub</a> <a class="ext btn ghost" href="https://vamp-plugins.org/vampy.html" target="_blank" rel="noopener">VamPy on vamp-plugins.org</a></p>
+
+<p>The current home of the code is the <strong><a href="https://github.com/vamp-plugins/vampy" class="ext" target="_blank" rel="noopener">vamp-plugins/vampy</a></strong> repository on GitHub, which holds the full history, the <a href="https://github.com/vamp-plugins/vampy/blob/master/README" class="ext" target="_blank" rel="noopener">README</a>, the <a href="https://github.com/vamp-plugins/vampy/tree/master/Example%20VamPy%20plugins" class="ext" target="_blank" rel="noopener">example plugins</a> and tagged releases up to <a href="https://github.com/vamp-plugins/vampy/tags" class="ext" target="_blank" rel="noopener">version 2.3</a>. It was previously hosted on SoundSoftware.ac.uk, which is no longer online.</p>
+
+<h2 id="what-it-is-for">What it is for</h2>
+
+<p>Vamp is an audio analysis and feature extraction plugin system with a C/C++ API. Vamp plugins are used for visualisation in hosts such as <a href="https://www.sonicvisualiser.org/" class="ext" target="_blank" rel="noopener">Sonic Visualiser</a>, or for batch feature extraction with <a href="https://vamp-plugins.org/sonic-annotator/" class="ext" target="_blank" rel="noopener">Sonic Annotator</a>. Plugins are normally written in C++, and the long development cycle does not support quick prototyping of feature extraction algorithms; nor are the skills needed for plugin development always of interest to audio researchers used to MATLAB or other high-level environments.</p>
+
+<p>VamPy makes Vamp plugin development, prototyping and deployment easier by using Python. Python is a high-productivity language that is very popular in science, and with <a href="https://numpy.org/" class="ext" target="_blank" rel="noopener">NumPy</a>, SciPy and matplotlib it offers capabilities similar to commercial modelling environments, together with a wide range of Semantic Web libraries.</p>
+
+<h2 id="how-it-works">How it works</h2>
+
+<figure class="img"><img src="/images/vampy-arch-dark.svg" alt="VamPy architecture" /><figcaption>How VamPy connects a Vamp host to Python plugins (after Figure B.1 of my PhD thesis).</figcaption></figure>
+
+<p>VamPy acts as a bridge between a Vamp host and Python scripts. It is installed like any other Vamp plugin; once installed, every suitably structured Python script in its plugin directory is presented to hosts as if it were a native Vamp plugin written in C++. VamPy embeds the Python interpreter and extends it with the data types defined by the Vamp C++ API, all within a single shared library.</p>
+
+<ul>
+  <li><strong>Function call translation:</strong> host calls such as <code class="language-plaintext highlighter-rouge">initialise()</code>, <code class="language-plaintext highlighter-rouge">process()</code> and <code class="language-plaintext highlighter-rouge">getRemainingFeatures()</code> are redirected to the Python plugin class through a generic set of C++ templates wrapping Python’s embedding API, so the translation code is largely generated by the compiler.</li>
+  <li><strong>Dynamic type inference:</strong> Python is dynamically typed while the Vamp API uses static C++ types. VamPy converts suitable Python objects, including NumPy arrays, to the C++ types a host expects, based on the context defined by the API (<a href="https://github.com/vamp-plugins/vampy/blob/master/PyTypeInterface.h" class="ext" target="_blank" rel="noopener">source</a>). For example, a single value is returned as a one-element vector when the API expects a sequence. A strict mode, set per plugin with a flag, enforces a one-to-one type mapping, which is useful when prototyping plugins that will later be ported to C++.</li>
+  <li><strong>Vamp data types in Python:</strong> the embedded <code class="language-plaintext highlighter-rouge">vampy</code> extension module exposes types such as <code class="language-plaintext highlighter-rouge">FeatureSet</code>, <code class="language-plaintext highlighter-rouge">RealTime</code> and <code class="language-plaintext highlighter-rouge">ParameterDescriptor</code>, so <code class="language-plaintext highlighter-rouge">import vampy</code> works inside any plugin without a separate installation.</li>
+  <li><strong>Process interfaces:</strong> audio can be passed to <code class="language-plaintext highlighter-rouge">process()</code> as nested Python lists (the legacy interface), as shared memory buffers, or as NumPy arrays, one per channel (<code class="language-plaintext highlighter-rouge">float32</code> samples in the time domain, <code class="language-plaintext highlighter-rouge">complex64</code> bins in the frequency domain).</li>
+</ul>
+
+<h2 id="using-vampy">Using VamPy</h2>
+
+<p>VamPy requires <strong>Python 2.7</strong> and loads only Python 2 code; <a href="https://numpy.org/" class="ext" target="_blank" rel="noopener">NumPy</a> is optional but strongly recommended, as plugins written in pure Python run much more slowly.</p>
+
+<ol>
+  <li>Build the VamPy plugin for your platform from the <a href="https://github.com/vamp-plugins/vampy" class="ext" target="_blank" rel="noopener">GitHub repository</a> (makefiles for Linux, macOS and Windows are included), or download the <a href="https://github.com/vamp-plugins/vampy/archive/refs/tags/vampy-2.3.tar.gz" class="ext" target="_blank" rel="noopener">version 2.3 source</a>. The prebuilt 2.3 binaries were hosted on SoundSoftware.ac.uk and are no longer available.</li>
+  <li>Copy the shared library (<code class="language-plaintext highlighter-rouge">vampy.so</code>, <code class="language-plaintext highlighter-rouge">vampy.dylib</code> or <code class="language-plaintext highlighter-rouge">vampy.dll</code>) to your Vamp plugin location (see <a href="https://vamp-plugins.org/download.html#install" class="ext" target="_blank" rel="noopener">How to Install</a>).</li>
+  <li>Copy the example plugins (<code class="language-plaintext highlighter-rouge">.py</code> files) from the <a href="https://github.com/vamp-plugins/vampy/tree/master/Example%20VamPy%20plugins" class="ext" target="_blank" rel="noopener">Example VamPy plugins</a> folder to the same place, then start your Vamp host: the scripts appear as ordinary plugins.</li>
+</ol>
+
+<p>A VamPy plugin is a Python script containing a single class with the same name as the file, for example <code class="language-plaintext highlighter-rouge">PyZeroCrossing.py</code> with <code class="language-plaintext highlighter-rouge">class PyZeroCrossing</code>. Scripts can also be kept in a separate directory given by the <code class="language-plaintext highlighter-rouge">VAMPY_EXTPATH</code> environment variable, and setting <code class="language-plaintext highlighter-rouge">VAMPY_VERBOSE</code> prints debug messages. The Python scripts themselves are portable across platforms, so publishing a plugin in Python can be the simplest way to make a Vamp plugin widely available. For a step-by-step introduction to writing a plugin and running it with Sonic Annotator, see my tutorial <a href="https://isophonics.net/content/getting-started-vampy" class="ext" target="_blank" rel="noopener">Getting started with VamPy</a> on Isophonics. Another good starting point is the <a href="https://github.com/vamp-plugins/vampy/blob/master/Example%20VamPy%20plugins/PySpectralFeatures.py" class="ext" target="_blank" rel="noopener">PySpectralFeatures</a> example; the <a href="https://github.com/vamp-plugins/vamp-plugin-sdk" class="ext" target="_blank" rel="noopener">Vamp plugin SDK</a> and its <a href="https://www.vamp-plugins.org/code-doc/" class="ext" target="_blank" rel="noopener">documentation</a> describe the underlying API.</p>
+
+<h2 id="in-my-research-and-teaching">In my research and teaching</h2>
+
+<p>VamPy was a key component of my <a href="/software/sawa/">SAWA framework</a>: it runs the analysis engine of <a href="/software/tempest/">SAWA TempEst</a>, where both the audio analysis and the resulting RDF data come from a VamPy plugin, and it let research prototypes written in Python be used without first reimplementing them in C++. Its architecture and type inference mechanism are described in Appendix B.2 of my <a href="/files/papers/fazekas2012thesis.pdf">PhD thesis</a>. I have also used it in teaching Music Informatics, so that students can prototype music information retrieval algorithms in Python and run them in any Vamp host.</p>
+
+<p>VamPy was developed at the <a href="https://c4dm.eecs.qmul.ac.uk/" class="ext" target="_blank" rel="noopener">Centre for Digital Music</a>, Queen Mary University of London, and partially funded by the EPSRC through the OMRAS2 project (EP/E017614/1). It is released under the same permissive licence as the Vamp SDK, and you are welcome to use the example code to make your own Python plugins for any purpose.</p>
+
+  </main>
+  <nav class="toc" aria-label="On this page"><p class="label">On this page</p><div class="toc-links"></div></nav>
+</div>
+</div>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div><p class="label">Contact</p><p><strong>George Fazekas</strong>, Reader in Semantic Audio<br>Centre for Digital Music, Queen Mary University of London, Mile End Road, London E1 4NS<br>george[dot]fazekas@qmul.ac.uk</p>
+</div>
+    <div><p class="label">Elsewhere</p><a href="https://orcid.org/0000-0003-2580-0007" class="ext" target="_blank" rel="noopener">ORCID</a><a href="https://www.linkedin.com/pub/george-fazekas/10/2bb/918" class="ext" target="_blank" rel="noopener">LinkedIn</a><a href="https://c4dm.eecs.qmul.ac.uk/" class="ext" target="_blank" rel="noopener">C4DM</a><a href="http://www.isophonics.net" class="ext" target="_blank" rel="noopener">Isophonics</a></div>
+  </div>
+  <p class="wrap copy">© 2014–2026 George Fazekas · Semantic Audio Lab, Centre for Digital Music · Queen Mary University of London</p>
+</footer>
+
+</body>
+</html>

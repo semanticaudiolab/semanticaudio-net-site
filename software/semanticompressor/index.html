@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head><script>document.documentElement.className+=" js"</script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SemantiCompressor · George Fazekas</title>
+<meta name="description" content="High-Level Semantic Metadata for the Control of Multitrack Adaptive Digital Audio…">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="/images/favicon-venn-180.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/theme/assets/css/main.css?v=1797068351">
+<script defer src="/theme/assets/js/main.js?v=1797068351"></script>
+</head>
+<body class="layout-page page-software-semanticompressor" data-base="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="/"><span class="brand-mark">◐</span><span class="brand-text"><span class="brand-name">George Fazekas</span><span class="brand-lab">Semantic Audio Lab</span></span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main"><div class="nav-item">
+        <a href="/"><span class="home-icon" aria-hidden="true">⌂</span> Home</a></div><div class="nav-item has-menu">
+        <a href="/research/">Research</a><div class="menu"><div class="menu-col"><p class="side-title">Research areas</p><div class="menu-links"><a href="/research/semantic-audio/">Semantic Audio</a><a href="/research/generative-music/">Generative Music</a><a href="/research/assistive-music-making/">Assistive Music Making</a><a href="/research/neural-audio/">Neural Audio and Signal Processing</a><a href="/research/music-mood/">Music and Mood</a><a href="/research/ontology/">Ontologies and Knowledge Representation</a></div></div><div class="menu-col"><p class="side-title">Activities</p><div class="menu-links"><a href="/research/partnerships/">Industry Partnerships</a><a href="/research/service/">Service and Conference Organisation</a><a href="/research/conferences/">Talks and Panels</a><a href="/research/awards/">Awards and Prizes</a><a href="/research/phd-topics/">PhD Topics and Funding</a><a href="/people/">People</a></div></div><div class="menu-col"><p class="side-title">Projects</p><div class="menu-links"><a href="/research/projects/raeng-fellowship/">Knowledge-driven Deep Learning for Music Informatics</a><a href="/research/projects/aim-cdt/">AIM CDT</a><a href="/research/projects/smart-eq/">Smart EQ</a><a href="/research/projects/controllable-music-generation/">Controllable Music Generation</a><a href="/research/projects/beyond-supervised-learning/">Beyond Supervised Learning</a><a href="/research/projects/assistive-loop-generation/">Assistive Loop Generation</a><a href="/research/projects/intelligent-audio-editing/">Intelligent Audio Editing</a><a href="/research/projects/smart-channel-strip/">Smart Channel Strip</a></div><a class="menu-more" href="/research/#projects">All projects →</a></div></div></div><div class="nav-item">
+        <a href="/teaching/">Teaching</a></div><div class="nav-item">
+        <a href="/people/">People</a></div><div class="nav-item has-menu">
+        <a href="/software/" class="active" aria-current="page">Resources</a><div class="menu"><div class="menu-col"><p class="side-title">Software</p><div class="menu-links"><a href="/software/sv-in-the-daw/">Sonic Visualiser in the DAW</a><a href="/software/moodplay/">Moodplay</a><a href="/software/moodconductor/">MoodConductor</a><a href="/software/sawa/">SAWA Framework</a><a href="/software/sawa-fe/">SAWA Feature Extractor</a><a href="/software/sawa-rec/">SAWA Recommender</a><a href="/software/tempest/">SAWA TempEst</a><a href="/software/semanticompressor/" class="active" aria-current="page">SemantiCompressor</a><a href="/software/vampy/">VamPy: Vamp Plugins in Python</a><a href="/software/">Software overview</a></div></div><div class="menu-col"><p class="side-title">Datasets</p><div class="menu-links"><a href="/datasets/#wasabi-similarity" class="anchor">WASABI similarity graphs</a><a href="/datasets/#functional-episodes" class="anchor">Functional Episodes</a><a href="/datasets/#diffvox" class="anchor">DiffVox presets</a><a href="/datasets/#fme-24" class="anchor">FME-24</a><a href="/datasets/#muchomusic" class="anchor">MuChoMusic</a><a href="/datasets/#jazzvar" class="anchor">JAZZVAR</a><a href="/datasets/#song-describer" class="anchor">Song Describer</a><a href="/datasets/#gender-coded-sound" class="anchor">Gender-coded sound</a><a href="/datasets/">All datasets</a></div></div><div class="menu-col"><p class="side-title">Ontologies</p><div class="menu-links"><a href="/ontologies/#music-ontology" class="anchor">Music Ontology</a><a href="/ontologies/#audiocommons" class="anchor">AudioCommons Ontology</a><a href="/ontologies/#studio" class="anchor">Studio Ontology</a><a href="/ontologies/#multitrack" class="anchor">Multitrack Ontology</a><a href="/ontologies/#temperament" class="anchor">Temperament Ontology</a><a href="/ontologies/#audio-features" class="anchor">Audio Features Ontology</a><a href="/ontologies/#audio-effects" class="anchor">Audio Effects Ontology (AUFX-O)</a><a href="/ontologies/#calma" class="anchor">CALMA Vocabulary</a><a href="/ontologies/#mobile-audio" class="anchor">Mobile Audio Ontology</a><a href="/ontologies/#instrument-taxonomies" class="anchor">Musical Instrument Taxonomies</a><a href="/ontologies/">All ontologies</a></div></div></div></div><div class="nav-item">
+        <a href="/publications/">Publications</a></div><div class="nav-item">
+        <a href="/news/">News</a></div><div class="nav-item">
+        <a href="/about/">About</a></div></nav>
+  </div>
+</header>
+
+<div id="main"><div class="wrap page-grid with-side"><aside class="sidenav" aria-label="Section menu"><div class="side-block">
+    <p class="side-title">Resources</p>
+    <div class="side-links"><a href="/software/" data-inplace>Overview</a></div>
+  </div><div class="side-block">
+    <p class="side-title">Software Tools</p>
+    <div class="side-links"><a href="/software/sv-in-the-daw/" data-inplace>Sonic Visualiser in the DAW</a><a href="/software/moodplay/" data-inplace>Moodplay</a><a href="/software/moodconductor/" data-inplace>MoodConductor</a><a href="/software/sawa/" data-inplace>SAWA Framework</a><a href="/software/sawa-fe/" data-inplace>SAWA Feature Extractor</a><a href="/software/sawa-rec/" data-inplace>SAWA Recommender</a><a href="/software/tempest/" data-inplace>SAWA TempEst</a><a href="/software/semanticompressor/" data-inplace class="active" aria-current="page">SemantiCompressor</a><a href="/software/vampy/" data-inplace>VamPy: Vamp Plugins in Python</a></div>
+  </div><div class="side-block">
+    <p class="side-title">Datasets</p>
+    <div class="side-links"><a href="/datasets/" data-inplace>All datasets</a></div>
+  </div><div class="side-block">
+    <p class="side-title">Ontologies</p>
+    <div class="side-links"><a href="/ontologies/" data-inplace>All ontologies</a></div>
+  </div><div class="side-block">
+    <p class="side-title">Elsewhere</p>
+    <div class="side-links"><a href="https://grateful-dead-live.github.io/" class="ext" target="_blank" rel="noopener">Grateful Dead Live</a><a href="https://sonicvisualiser.org/" class="ext" target="_blank" rel="noopener">Sonic Visualiser</a><a href="https://sonicvisualiser.org/platform#daw" class="ext" target="_blank" rel="noopener">Sonic Visualiser DAW plugins (ARA)</a><a href="https://www.sonicvisualiser.org/tony/" class="ext" target="_blank" rel="noopener">Tony</a></div>
+  </div></aside>
+<main id="content" class="prose"><p class="crumbs"><a href="/">Home</a> / <a href="/software/">Resources</a></p><h1>SemantiCompressor</h1><p>High-Level Semantic Metadata for the Control of Multitrack Adaptive Digital Audio Effects</p>
+
+<p>In joint work with Thomas Wilmering we introduced a new class of audio effects that exploit Semantic Web technologies and content analysis to streamline certain aspects of the music production workflow. To demonstrate this idea, we made a compressor plugin that can recall presets when certain musical features (such as a repeated chorus or a chord pattern) are recognised from the audio.</p>
+
+<figure class="img"><img src="/images/sadafx-dark.svg" alt="Semantic Adaptive DaFX" /><figcaption>Concept diagram for Semantic Adaptive DaFX</figcaption></figure>
+
+<p>The overall concept is demonstrated by the above diagram showing how adaptation to musical features can take place in an adaptive DaFX.</p>
+
+<h2 id="background-and-objectives">Background and Objectives</h2>
+
+<p>In order to apply audio effects selectively on events in a multitrack project, audio engineers and music producers often have to manually annotate the music. Existing adaptive digital audio effects predominantly use low-level features for the control data, which do not typically correspond to high-level musicological or semantic information. We proposed a new class of adaptive audio effects exemplified by SemantiCompressor which uses high-level semantic audio features to obtain control data for multitrack effects. Features include note onset times, chords, instrument families, and semantic music structure such as choruses and verses. Implemented as a plugin, the SemantiCompressor is designed to be integrated in a multitrack production environment, with metadata expressed in RDF using the <a href="http://www.musicontology.com" class="ext" target="_blank" rel="noopener">Music</a>, <a href="http://w3id.org/afo/onto/1.1" class="ext" target="_blank" rel="noopener">Audio Features</a>, <a href="http://www.isophonics.net/content/studio-ontology" class="ext" target="_blank" rel="noopener">Studio</a> and <a href="http://dx.doi.org/10.5281/zenodo.55566" class="ext" target="_blank" rel="noopener">Audio Effects</a> ontologies.</p>
+
+<h2 id="implementation">Implementation</h2>
+
+<p>SemantiCompressor can be configured in the context of selected musical events or regions of multitrack recordings. These can be assigned individual parameter settings. The settings are then stored and recalled automatically in a similar musical context. Temporal segments may be derived from automatic structural segmentation, recognised chord progressions or the onsets of specific instruments. The interface of the plugin is shown below with typical dynamic range compressor parameters on the left and semantic controls on the right.</p>
+
+<figure class="img"><img src="/images/semanticomp1.png" alt="Semantic Adaptive DaFX" /><figcaption>SemantiCompressor a Semantic Adaptive DaFX</figcaption></figure>
+
+<p>In a typical production workflow, an audio engineer may want to apply dynamic compression for the chorus sections of a song with different settings than the verses for instance. SemantiCompressor adapts its settings according to presets and structural segmentation data retrieved from a built-in RDF store. Therefore it is no longer necessary to select the respective segments manually or go through a tedious automation editing process. For efficiency, we employed an in-memory RDF graph store (For this project, I created a light-weight C++ wrapper around librdf, which provides an RDF API and SPARQL end-point over a fast key-value store).</p>
+
+<figure class="img"><img src="/images/semanticomp2.png" alt="Semantic Adaptive DaFX" /><figcaption>SemantiCompressor utility tab showing SPARQL queries running in the background.</figcaption></figure>
+
+<p>More details about the implementation and examples of queries can be found in <a href="http://www.aes.org/e-lib/browse.cfm?elib=16508" class="ext" target="_blank" rel="noopener">our paper</a> “<em>High Level Semantic Metadata for the Control of Multitrack Adaptive Audio Effects</em>”. The work also led to further joint work on the semantic control of effects with Birmingham City University in the <a href="/research/projects/safe/">SAFE project</a>.</p>
+
+<h2 id="selected-publications">Selected Publications</h2>
+
+<p>Publications related to this work. Links to abstracts and further papers are on the <a href="/publications/">publications page</a>.</p>
+
+<ul>
+  <li>Wilmering, T., Fazekas, G. and Sandler, M. (2016) “AUFX-O: Novel Methods for the Representation of Audio Processing Workflows”, <em>The Semantic Web: 15th International Semantic Web Conference (ISWC), 17-21 Oct., Kobe, Japan</em>, Vol. 9982, pp. 229-237. <a href="/files/papers/wilmering2016iswc.pdf">PDF</a> <a href="https://doi.org/10.1007/978-3-319-46547-0_24" class="ext" target="_blank" rel="noopener">DOI</a></li>
+  <li>Barthet, M., Fazekas, G., Thalmann, F., Sandler, M. and Wiggins, G. A. (2016) “Crossroads: Interactive Music Systems Transforming Performance, Production and Listening”, <em>ACM CHI Conference on Human Factors in Computing Systems (CHI), 7-12 May, San Jose, CA, USA</em>. <a href="/files/papers/barthet2016chi.pdf">PDF</a></li>
+  <li>Wilmering, T., Fazekas, G. and Sandler, M. (2012) “High level semantic metadata for the control of multitrack adaptive audio effects”, <em>133rd Convention of the Audio Engineering Society (AES), 26-29 Oct., San Francisco, CA, USA</em>. <a href="/files/papers/wilmering2012high.pdf">PDF</a></li>
+  <li>Wilmering, T., Fazekas, G. and Sandler, M. (2013) “Audio Effect Classification Based on Auditory Perceptual Attributes”, <em>135th Convention of the Audio Engineering Society (AES), 17-20 Oct., New York, NY, USA</em>. <a href="/files/papers/wilmering2013audio.pdf">PDF</a></li>
+  <li>Fazekas, G. and Sandler, M. (2012) “Knowledge Representation Issues in Audio-Related Metadata Model Design”, <em>133rd Convention of the Audio Engineering Society (AES), 26-29 Oct., San Francisco, CA, USA</em>. <a href="/files/papers/fazekas2012aes133.pdf">PDF</a></li>
+</ul>
+
+  </main>
+  <nav class="toc" aria-label="On this page"><p class="label">On this page</p><div class="toc-links"></div></nav>
+</div>
+</div>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div><p class="label">Contact</p><p><strong>George Fazekas</strong>, Reader in Semantic Audio<br>Centre for Digital Music, Queen Mary University of London, Mile End Road, London E1 4NS<br>george[dot]fazekas@qmul.ac.uk</p>
+</div>
+    <div><p class="label">Elsewhere</p><a href="https://orcid.org/0000-0003-2580-0007" class="ext" target="_blank" rel="noopener">ORCID</a><a href="https://www.linkedin.com/pub/george-fazekas/10/2bb/918" class="ext" target="_blank" rel="noopener">LinkedIn</a><a href="https://c4dm.eecs.qmul.ac.uk/" class="ext" target="_blank" rel="noopener">C4DM</a><a href="http://www.isophonics.net" class="ext" target="_blank" rel="noopener">Isophonics</a></div>
+  </div>
+  <p class="wrap copy">© 2014–2026 George Fazekas · Semantic Audio Lab, Centre for Digital Music · Queen Mary University of London</p>
+</footer>
+
+</body>
+</html>

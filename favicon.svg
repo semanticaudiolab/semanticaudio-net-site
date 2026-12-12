@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Site icon inspired by the home-page research Venn diagram: Semantic Audio (red) and Knowledge and
+       representation (purple) overlapping, with yellow area "petals" on the edge of Semantic Audio and one in the overlap. -->
+  <defs>
+    <radialGradient id="a" cx="0.7" cy="0.45" r="0.8"><stop offset="0" stop-color="#e0533d"/><stop offset="1" stop-color="#f0a08f"/></radialGradient>
+    <radialGradient id="k" cx="0.3" cy="0.5" r="0.85"><stop offset="0" stop-color="#7b3fbf"/><stop offset="1" stop-color="#c3a6e8"/></radialGradient>
+  </defs>
+  <g stroke="#e8e6ef" stroke-opacity=".7" stroke-width=".8">
+    <circle cx="27" cy="32" r="16" fill="url(#a)" fill-opacity=".95"/>
+    <circle cx="43" cy="32" r="16" fill="url(#k)" fill-opacity=".85"/>
+    <g fill="#f2d94e">
+      <ellipse cx="27" cy="15" rx="6" ry="3.6"/>
+      <ellipse cx="14.5" cy="20" rx="5.6" ry="3.4" transform="rotate(-42 14.5 20)"/>
+      <ellipse cx="10" cy="32" rx="3.6" ry="6"/>
+      <ellipse cx="14.5" cy="44" rx="5.6" ry="3.4" transform="rotate(42 14.5 44)"/>
+      <ellipse cx="27" cy="49" rx="6" ry="3.6"/>
+      <ellipse cx="35" cy="32" rx="4.2" ry="3.2"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head><script>document.documentElement.className+=" js"</script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Music and Mood · George Fazekas</title>
+<meta name="description" content="How does music affect our mood?">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="/images/favicon-venn-180.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/theme/assets/css/main.css?v=1797068351">
+<script defer src="/theme/assets/js/main.js?v=1797068351"></script>
+</head>
+<body class="layout-page page-research-music-mood" data-base="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="/"><span class="brand-mark">◐</span><span class="brand-text"><span class="brand-name">George Fazekas</span><span class="brand-lab">Semantic Audio Lab</span></span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main"><div class="nav-item">
+        <a href="/"><span class="home-icon" aria-hidden="true">⌂</span> Home</a></div><div class="nav-item has-menu">
+        <a href="/research/" class="active" aria-current="page">Research</a><div class="menu"><div class="menu-col"><p class="side-title">Research areas</p><div class="menu-links"><a href="/research/semantic-audio/">Semantic Audio</a><a href="/research/generative-music/">Generative Music</a><a href="/research/assistive-music-making/">Assistive Music Making</a><a href="/research/neural-audio/">Neural Audio and Signal Processing</a><a href="/research/music-mood/" class="active" aria-current="page">Music and Mood</a><a href="/research/ontology/">Ontologies and Knowledge Representation</a></div></div><div class="menu-col"><p class="side-title">Activities</p><div class="menu-links"><a href="/research/partnerships/">Industry Partnerships</a><a href="/research/service/">Service and Conference Organisation</a><a href="/research/conferences/">Talks and Panels</a><a href="/research/awards/">Awards and Prizes</a><a href="/research/phd-topics/">PhD Topics and Funding</a><a href="/people/">People</a></div></div><div class="menu-col"><p class="side-title">Projects</p><div class="menu-links"><a href="/research/projects/raeng-fellowship/">Knowledge-driven Deep Learning for Music Informatics</a><a href="/research/projects/aim-cdt/">AIM CDT</a><a href="/research/projects/smart-eq/">Smart EQ</a><a href="/research/projects/controllable-music-generation/">Controllable Music Generation</a><a href="/research/projects/beyond-supervised-learning/">Beyond Supervised Learning</a><a href="/research/projects/assistive-loop-generation/">Assistive Loop Generation</a><a href="/research/projects/intelligent-audio-editing/">Intelligent Audio Editing</a><a href="/research/projects/smart-channel-strip/">Smart Channel Strip</a></div><a class="menu-more" href="/research/#projects">All projects →</a></div></div></div><div class="nav-item">
+        <a href="/teaching/">Teaching</a></div><div class="nav-item">
+        <a href="/people/">People</a></div><div class="nav-item has-menu">
+        <a href="/software/">Resources</a><div class="menu"><div class="menu-col"><p class="side-title">Software</p><div class="menu-links"><a href="/software/sv-in-the-daw/">Sonic Visualiser in the DAW</a><a href="/software/moodplay/">Moodplay</a><a href="/software/moodconductor/">MoodConductor</a><a href="/software/sawa/">SAWA Framework</a><a href="/software/sawa-fe/">SAWA Feature Extractor</a><a href="/software/sawa-rec/">SAWA Recommender</a><a href="/software/tempest/">SAWA TempEst</a><a href="/software/semanticompressor/">SemantiCompressor</a><a href="/software/vampy/">VamPy: Vamp Plugins in Python</a><a href="/software/">Software overview</a></div></div><div class="menu-col"><p class="side-title">Datasets</p><div class="menu-links"><a href="/datasets/#wasabi-similarity" class="anchor">WASABI similarity graphs</a><a href="/datasets/#functional-episodes" class="anchor">Functional Episodes</a><a href="/datasets/#diffvox" class="anchor">DiffVox presets</a><a href="/datasets/#fme-24" class="anchor">FME-24</a><a href="/datasets/#muchomusic" class="anchor">MuChoMusic</a><a href="/datasets/#jazzvar" class="anchor">JAZZVAR</a><a href="/datasets/#song-describer" class="anchor">Song Describer</a><a href="/datasets/#gender-coded-sound" class="anchor">Gender-coded sound</a><a href="/datasets/">All datasets</a></div></div><div class="menu-col"><p class="side-title">Ontologies</p><div class="menu-links"><a href="/ontologies/#music-ontology" class="anchor">Music Ontology</a><a href="/ontologies/#audiocommons" class="anchor">AudioCommons Ontology</a><a href="/ontologies/#studio" class="anchor">Studio Ontology</a><a href="/ontologies/#multitrack" class="anchor">Multitrack Ontology</a><a href="/ontologies/#temperament" class="anchor">Temperament Ontology</a><a href="/ontologies/#audio-features" class="anchor">Audio Features Ontology</a><a href="/ontologies/#audio-effects" class="anchor">Audio Effects Ontology (AUFX-O)</a><a href="/ontologies/#calma" class="anchor">CALMA Vocabulary</a><a href="/ontologies/#mobile-audio" class="anchor">Mobile Audio Ontology</a><a href="/ontologies/#instrument-taxonomies" class="anchor">Musical Instrument Taxonomies</a><a href="/ontologies/">All ontologies</a></div></div></div></div><div class="nav-item">
+        <a href="/publications/">Publications</a></div><div class="nav-item">
+        <a href="/news/">News</a></div><div class="nav-item">
+        <a href="/about/">About</a></div></nav>
+  </div>
+</header>
+
+<div id="main"><div class="wrap page-grid with-side"><aside class="sidenav" aria-label="Section menu"><div class="side-block">
+    <p class="side-title">Overview</p>
+    <div class="side-links"><a href="/research/" data-inplace>Research overview</a></div>
+  </div><div class="side-block">
+    <p class="side-title">Research areas</p>
+    <div class="side-links"><a href="/research/semantic-audio/" data-inplace>Semantic Audio</a><a href="/research/generative-music/" data-inplace>Generative Music</a><a href="/research/assistive-music-making/" data-inplace>Assistive Music Making</a><a href="/research/neural-audio/" data-inplace>Neural Audio and Signal Processing</a><a href="/research/music-mood/" data-inplace class="active" aria-current="page">Music and Mood</a><a href="/research/ontology/" data-inplace>Ontologies and Knowledge Representation</a></div>
+  </div><div class="side-block">
+    <p class="side-title">Activities</p>
+    <div class="side-links"><a href="/research/partnerships/" data-inplace>Industry Partnerships</a><a href="/research/service/" data-inplace>Service and Conference Organisation</a><a href="/research/conferences/" data-inplace>Talks and Panels</a><a href="/research/awards/" data-inplace>Awards and Prizes</a><a href="/research/phd-topics/" data-inplace>PhD Topics and Funding</a><a href="/people/" data-inplace>People</a></div>
+  </div><div class="side-block">
+    <p class="side-title">Projects</p>
+    <div class="side-links"><a href="/research/projects/raeng-fellowship/" data-inplace>Knowledge-driven Deep Learning for Music Informatics</a><a href="/research/projects/aim-cdt/" data-inplace>AIM CDT</a><a href="/research/projects/smart-eq/" data-inplace>Smart EQ</a><a href="/research/projects/controllable-music-generation/" data-inplace>Controllable Music Generation</a><a href="/research/projects/beyond-supervised-learning/" data-inplace>Beyond Supervised Learning</a><a href="/research/projects/assistive-loop-generation/" data-inplace>Assistive Loop Generation</a><a href="/research/projects/intelligent-audio-editing/" data-inplace>Intelligent Audio Editing</a><a href="/research/projects/smart-channel-strip/" data-inplace>Smart Channel Strip</a><a href="/research/projects/revamp/" data-inplace>ReVamp</a><a href="/research/projects/music-language-models/" data-inplace>Music-Language Models</a><a href="/research/projects/optical-music-recognition/" data-inplace>Optical Music Recognition</a><a href="/research/projects/perceptual-music-understanding/" data-inplace>Perceptual End-to-End Learning</a><a href="/research/projects/fast/" data-inplace>FAST-IMPACt</a><a href="/research/projects/audiocommons/" data-inplace>Audio Commons</a><a href="/research/projects/intelligentfx/" data-inplace>IntelligentFX</a><a href="/research/projects/m4/" data-inplace>M4</a><a href="/research/projects/sovarr/" data-inplace>SOVARR</a><a href="/research/projects/safe/" data-inplace>SAFE</a><a href="/research/projects/calma/" data-inplace>CALMA</a><a href="/research/projects/ai-music-china-uk/" data-inplace>AI & Music China–UK</a><a href="/research/projects/music/" data-inplace>MUSIC</a></div>
+  </div></aside>
+<main id="content" class="prose"><p class="crumbs"><a href="/">Home</a> / <a href="/research/">Research</a></p><h1>Music and Mood</h1><img class="lead-img centered" src="/images/musicmood.jpg" alt=""><p>How does music affect our mood? How can we model our emotional response to music? How can we exploit such models e.g. for professional music recommendation, for wellbeing applications or to create new experiences in live music performance?</p>
+
+<h2 id="current-work">Current work</h2>
+
+<ul>
+  <li><strong>Mood in film music.</strong> PhD researcher Ruby Crocker studies how mood and emotion change over time in film music, where music reinforces the mood of the narrative for much of a film. Her work includes FME-24, a film, music and emotion dataset (2026), a temporal analysis of how listeners perceive emotion in film music (SMC 2024), feature-based modelling of perceived emotion (CMMR 2025), emotion-based film music retrieval with handcrafted and deep models (ICMC 2026), and studies of sound design and music in storytelling. The work is relevant to composition for film, television and games, and to music collections used by editors and producers.</li>
+  <li><strong>Generating music with a target emotion.</strong> PhD researcher Jincheng Zhang’s emotion-conditioned symbolic music generation turns mood models around: instead of recognising emotion, it composes music that expresses it. See <a href="/research/generative-music/#emotion--and-style-conditioned-composition">Generative Music</a>.</li>
+  <li><strong>Emotion and personal listening.</strong> Equalisation can shape how a listener responds emotionally to music. In the <a href="/research/projects/smart-eq/">Smart EQ</a> project with Yamaha, PhD researcher Georgios Velissaridis studies how listening purpose and context shape preferred EQ and volume, and is developing a cognitive model of purposeful listening, starting from whether foundation models can predict the emotions people associate with timbre.</li>
+</ul>
+
+<h2 id="earlier-work">Earlier work</h2>
+
+<p>My foray into this exciting field of research started with the <a href="/research/projects/m4/">Making Musical Moods Metadata (M4)</a> project and a <a href="http://dx.doi.org/10.1007/978-3-642-41248-6_13" class="ext" target="_blank" rel="noopener">review paper</a> which summarises well why this research field is so interesting:</p>
+
+<p><em>The striking ability of music to elicit emotions assures its prominent status in human culture and everyday life. Music is often enjoyed and sought for its ability to induce or convey emotions, which may manifest in anything from a slight variation in mood, to changes in our physical condition and actions. Consequently, research on how we might associate musical pieces with emotions and, more generally, how music brings about an emotional response is attracting ever increasing attention.</em></p>
+
+<figure class="img"><img src="/images/moodplay-ui.jpg" alt="MyMoodplay interface" /><figcaption>MyMoodPlay music mood browser interface</figcaption></figure>
+
+<p>In M4 we collaborated with the BBC and iLikeMusic to create mood-based recommendation for professional users in radio and television programme production. This led to work on building novel semantic mood models using production music tags, as well as further collaboration with researchers from the Finnish Centre of Excellence in Interdisciplinary Music Research and Queen Mary, investigating the benefit of using curated editorial tags and contextual information such as acculturation or genre in semantic mood modelling. Another strand of my research is looking into mood-based music performance and wellbeing applications. Projects in this category include Moodconductor, a live performance system which allows audience members to provide real-time feedback to musicians using a smart phone application. MoodPlay and MyMoodPlay use a similar interaction mechanism to navigate music collections.</p>
+
+<h3 id="mood-based-music-recommendation">Mood-based music recommendation</h3>
+
+<p>Recommending music for professional use presents challenges that are substantially different from those faced by systems targeting recreational listeners and other types of end users. Key challenges include</p>
+
+<ul>
+  <li>the task-specificity of the music seeking activity</li>
+  <li>the prime importance of context (e.g. sourcing music for a Christmas programme?)</li>
+  <li>the difficulty in applying conventional user modelling techniques</li>
+  <li>scaling for large collections of production music where</li>
+  <li>editorial metadata items such as artist name are often meaningless.</li>
+</ul>
+
+<p>Other important challenges are similar to those of conventional recommender systems, including <em>relevance</em> to user needs, <em>novelty</em>, that is, the need for an element of surprise, <em>transparency</em>, i.e., clarity of recommendation and the need for reaching the long-tail of large collections as noted by <a href="https://www.slideshare.net/plamere/music-recommendation-and-discovery" class="ext" target="_blank" rel="noopener">Oscar Celma et.al. in this tutorial</a>. Leveraging the skills and knowledge of professional users in selecting an initial collection of seed songs, the combination of content-based and tag-based recommendation provides a promising route in solving some of the above mentioned problems. This is the approach we took in the M4 project described <a href="/research/projects/m4/">here in more detail</a>.</p>
+
+<h3 id="semantic-mood-models">Semantic Mood Models</h3>
+
+<p>A key aspect of mood-based navigation and recommendation systems are models describing human affective states as well as the relationships between human emotion (measured by behavioural and/or physiological responses) and the music, e.g., audio features or folksonomies describing tracks. Many prior works are based on the circumplex model, which assumes that affective states may be described as the product of responses from two or more independent neurophysiological systems. A 2D model is often cited as the Russell/Thayer Arousal-Valence (AV) space, where the horizontal axis represents valence, a pleasure–displeasure continuum, while the vertical axis represents arousal, a passive-active continuum. This model is supported by research in Psychology (see e.g. Posner, 2005) and also validated in music cognition (Schubert, 1999). A strong line of research in music informatics sometimes denoted MER (music emotion recognition) aims at creating machine learning models to estimate AV coordinates based on audio features. However, such models rarely take context into account and research often results in black-box machine learning systems, a problem which we addressed by comparing different kinds of ground-truth data (e.g. folksonomies vs. expert annotation) as well as incorporating extra and intra-musical context.</p>
+
+<figure class="img"><img src="/images/av-models-left-dark.svg" alt="mood spaces, first map" /><figcaption>Mapping music tags to the AV space using crowd-sourced and curated data (1 of 2).</figcaption></figure>
+
+<figure class="img"><img src="/images/av-models-right-dark.svg" alt="mood spaces, second map" /><figcaption>Mapping music tags to the AV space using crowd-sourced and curated data (2 of 2).</figcaption></figure>
+
+<p>We investigated how mood modeling may benefit from using curated editorial tags as opposed to the conventional method of using folksonomies to train music tagging systems. <a href="http://ieeexplore.ieee.org/document/6618436/" class="ext" target="_blank" rel="noopener">Our research showed</a> that the use of curated editorial data provides a statistically significant improvement compared to crowd-sourced data for predicting moods perceived in music. I also became interested in the role of context in mood prediction so we looked at the <a href="/files/papers/kosta2013ismir.pdf">influence of culture on mood perception</a> in Greek vs. non-Greek listeners. We also looked at the role of genre in <a href="http://dx.doi.org/10.1109/TAFFC.2015.2462841" class="ext" target="_blank" rel="noopener">joint work published in IEEE Transactions on Affective Computing</a>, where we found that genre-adaptive modeling strongly benefits music mood estimation.</p>
+
+<div class="table-scroll">
+<table class="results">
+  <caption>Tag-based genres</caption>
+  <thead>
+    <tr><th scope="col"></th><th scope="col">ACTwg</th><th scope="col">ACT-SLPwg</th><th scope="col">ACTwg-SLP</th><th scope="col">ACTwg-SLPwg</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">Valence</th><td><strong>0.457</strong> <small>0.005</small> *</td><td><strong>0.434</strong> <small>0.017</small>† *</td><td><strong>0.406</strong> <small>0.004</small>† *</td><td><strong>0.457</strong> <small>0.004</small> *</td></tr>
+    <tr><th scope="row">Arousal</th><td><strong>0.488</strong> <small>0.003</small>†</td><td>0.722 <small>0.006</small></td><td><strong>0.741</strong> <small>0.002</small>† *</td><td><strong>0.732</strong> <small>0.003</small></td></tr>
+    <tr><th scope="row">Tension</th><td><strong>0.397</strong> <small>0.004</small>† *</td><td><strong>0.505</strong> <small>0.017</small></td><td><strong>0.513</strong> <small>0.005</small>† *</td><td><strong>0.518</strong> <small>0.004</small> *</td></tr>
+  </tbody>
+  <tbody>
+    <tr><th scope="row">Atmospheric</th><td>0.391 <small>0.033</small>†</td><td>0.689 <small>0.013</small>†</td><td><strong>0.700</strong> <small>0.011</small>†</td><td>0.631 <small>0.035</small> *</td></tr>
+    <tr><th scope="row">Happy</th><td><strong>0.431</strong> <small>0.004</small>† *</td><td><strong>0.367</strong> <small>0.032</small> *</td><td><strong>0.358</strong> <small>0.014</small>† *</td><td><strong>0.389</strong> <small>0.006</small> *</td></tr>
+    <tr><th scope="row">Dark</th><td><strong>0.366</strong> <small>0.027</small>†</td><td><strong>0.300</strong> <small>0.025</small> *</td><td>0.197 <small>0.026</small>† *</td><td><strong>0.268</strong> <small>0.041</small></td></tr>
+    <tr><th scope="row">Sad</th><td><strong>0.310</strong> <small>0.005</small>† *</td><td>0.288 <small>0.012</small>†</td><td><strong>0.333</strong> <small>0.008</small> *</td><td><strong>0.330</strong> <small>0.005</small> *</td></tr>
+    <tr><th scope="row">Angry</th><td><strong>0.553</strong> <small>0.005</small>† *</td><td><strong>0.643</strong> <small>0.016</small> *</td><td><strong>0.603</strong> <small>0.008</small>† *</td><td><strong>0.643</strong> <small>0.006</small> *</td></tr>
+    <tr><th scope="row">Sensual</th><td>0.357 <small>0.024</small>† *</td><td><strong>0.546</strong> <small>0.009</small>†</td><td>0.480 <small>0.047</small> *</td><td>0.517 <small>0.045</small></td></tr>
+    <tr><th scope="row">Sentimental</th><td><strong>0.255</strong> <small>0.008</small>†</td><td>0.282 <small>0.027</small></td><td><strong>0.334</strong> <small>0.015</small></td><td><strong>0.338</strong> <small>0.017</small></td></tr>
+  </tbody>
+  <tbody>
+    <tr><th scope="row"><em>Average</em></th><td>0.401</td><td>0.478</td><td>0.466</td><td>0.482</td></tr>
+  </tbody>
+</table>
+
+<table class="results">
+  <caption>Audio-based genres</caption>
+  <thead>
+    <tr><th scope="col"></th><th scope="col">ACTwg</th><th scope="col">ACT-SLPwg</th><th scope="col">ACTwg-SLP</th><th scope="col">ACTwg-SLPwg</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">Valence</th><td><strong>0.456</strong> <small>0.004</small>† *</td><td><strong>0.397</strong> <small>0.018</small>† *</td><td><strong>0.406</strong> <small>0.004</small>† *</td><td><strong>0.431</strong> <small>0.004</small> *</td></tr>
+    <tr><th scope="row">Arousal</th><td><strong>0.489</strong> <small>0.004</small>†</td><td>0.725 <small>0.006</small>†</td><td><strong>0.741</strong> <small>0.002</small> *</td><td><strong>0.741</strong> <small>0.005</small> *</td></tr>
+    <tr><th scope="row">Tension</th><td><strong>0.400</strong> <small>0.005</small>† *</td><td><strong>0.497</strong> <small>0.017</small>†</td><td><strong>0.513</strong> <small>0.005</small> *</td><td><strong>0.520</strong> <small>0.005</small> *</td></tr>
+  </tbody>
+  <tbody>
+    <tr><th scope="row">Atmospheric</th><td><strong>0.423</strong> <small>0.027</small>†</td><td><strong>0.699</strong> <small>0.014</small></td><td><strong>0.703</strong> <small>0.012</small></td><td>0.689 <small>0.024</small></td></tr>
+    <tr><th scope="row">Happy</th><td><strong>0.434</strong> <small>0.008</small>† *</td><td><strong>0.331</strong> <small>0.031</small>†</td><td><strong>0.362</strong> <small>0.017</small> *</td><td><strong>0.369</strong> <small>0.012</small> *</td></tr>
+    <tr><th scope="row">Dark</th><td><strong>0.381</strong> <small>0.025</small>†</td><td><strong>0.275</strong> <small>0.021</small></td><td>0.208 <small>0.031</small> *</td><td><strong>0.270</strong> <small>0.037</small></td></tr>
+    <tr><th scope="row">Sad</th><td><strong>0.317</strong> <small>0.007</small>† *</td><td>0.291 <small>0.011</small>†</td><td><strong>0.340</strong> <small>0.007</small> *</td><td><strong>0.338</strong> <small>0.006</small> *</td></tr>
+    <tr><th scope="row">Angry</th><td><strong>0.552</strong> <small>0.007</small>† *</td><td><strong>0.629</strong> <small>0.017</small> *</td><td><strong>0.602</strong> <small>0.007</small>†</td><td><strong>0.639</strong> <small>0.004</small> *</td></tr>
+    <tr><th scope="row">Sensual</th><td>0.384 <small>0.015</small>†</td><td><strong>0.545</strong> <small>0.011</small></td><td>0.511 <small>0.024</small>† *</td><td><strong>0.546</strong> <small>0.021</small></td></tr>
+    <tr><th scope="row">Sentimental</th><td><strong>0.283</strong> <small>0.013</small>† *</td><td>0.289 <small>0.026</small>†</td><td><strong>0.369</strong> <small>0.019</small></td><td><strong>0.377</strong> <small>0.017</small> *</td></tr>
+  </tbody>
+  <tbody>
+    <tr><th scope="row"><em>Average</em></th><td>0.412</td><td>0.468</td><td>0.476</td><td>0.492</td></tr>
+  </tbody>
+</table>
+<p class="table-note">Comparison of different techniques for genre-adaptive semantic mood modeling.</p>
+</div>
+
+<p>Results from our paper “Genre-adaptive Semantic Computing and Audio-based modelling for Music Mood Annotation” show taking genre information into account yields consistent improvements, with our novel technique denoted <em>ACTwg-SLPwg</em> being the highest performing model. This combines semantic computing and audio-based modelling in a genre-adaptive manner and performs particularly well in valence prediction which is a notoriously difficult task for machine learning models.</p>
+
+<h3 id="mood-conductor">Mood Conductor</h3>
+
+<p>Another interesting area where affective computing can be applied is live music performance. In a classical concert situation the audience listens to music in a passive manner. However, many performance styles including improvised music would benefit from more pronounced feedback than conventional expression of appraisal or content/discontent, like cheering or applause. The goal of the <a href="/software/moodconductor/">MoodConductor system</a> is to facilitate real-time continuous feedback from the audience to performers during a show. Since conventional means of appraisal also relate to emotions, using emotion cues may be a valuable mechanism to provide this feedback. MoodConductor tested this hypothesis successfully in several live performance events.</p>
+
+<figure class="img"><img src="/images/mc-slide.jpg" alt="MC" /><figcaption>Presentation slide showing the smart phone interface and various concert footage.</figcaption></figure>
+
+<p>In a MoodConductor performance, audience indicated emotion cues are collected using a server, clustered in real-time and visualised. Both the audience and the performers can see the visualisation and the system also logs all data. The system, including the backend architecture and real-time clustering algorithm I developed is described in more detail in our paper: <a href="/files/papers/fazekas2014lncs-preprint.pdf">Novel Methods in Facilitating Audience and Performer Interaction Using the Mood Conductor Framework</a> published in Sound Music and Motion, Lecture Notes In Computer Science (LNCS) Vol. 8905. You can find more info on <a href="/software/moodconductor/">this page</a> too.</p>
+
+<h3 id="moodplay">MoodPlay</h3>
+
+<p>While MoodConductor focusses on live performance, navigating large collections could also benefit from a similar interaction mechanism based on mood. MoodPlay and MyMoodPlay exploited the software infrastructure of Mood Conductor and our research in semantic mood modelling to create an interactive installation (MoodPlay) and a personalised mood-based browser (MyMoodPlay).</p>
+
+<figure class="img"><img src="/images/moodplay2.jpg" alt="Moodplay at DS15" /><figcaption>Fighting over control :) at Digital Shoreditch 2015</figcaption></figure>
+
+<p>Moodplay allows users to collectively select music and control lighting effects conveying their desired emotions. The system combines audio and semantic web technologies to provide personalised and interactive musical experiences. In order to vote for the music, participants can choose degree of energy and pleasantness (Arousal-Valence) on a 2D smart phone interface using our Mood Conductor web app. The system was exhibited at several venues and we conducted surveys measuring the effectiveness of the interaction. A paper about the system <em><a href="https://doi.org/10.1145/2814895.2814922" class="ext" target="_blank" rel="noopener">Moodplay: an interactive mood-based musical experience</a></em> has been published at Audio Mostly in 2015. More information about Moodplay can be found <a href="/software/moodplay/">here</a>.</p>
+
+<h3 id="mymoodplay">MyMoodPlay</h3>
+
+<p>myMoodplay was spawned from the ideas of Moodplay but it focussed on personal mood-based collection navigation. This idea was one of the interesting suggestions we got during exhibiting Moodplay at various venues. myMoodplay is a web app that allows users to interactively discover music by selecting desired emotions. The application uses the Web Audio API, JavaScript animation for visualisation, linked data formats and affective computing technologies. We explore how artificial intelligence, the Semantic Web and audio synthesis can be combined to provide new personalised online musical experiences. Users can choose degrees of energy and pleasantness to shape the desired musical mood trajectory. Semantic Web technologies have been embedded in the system to query mood coordinates from a triple store using a SPARQL endpoint and to connect to external linked data sources for metadata. More info about moodplay can be found <a href="/software/moodplay/#mymoodplay">here</a> while our paper “Mymoodplay: an Interactive Mood-Based Music Discovery App” can be <a href="/files/papers/allik2016wac.pdf">downloaded from here</a>.</p>
+
+<h3 id="references">References</h3>
+
+<ul>
+  <li>Posner, J. and Russell, J. and Peterson B. (2005) “The circumplex model of affect: An integrative approach to affective neuroscience, cognitive development, and psychopathology.” Development and Psychopathology Journal, 17(3) pp. 715–734. DOI:10.1017/S0954579405050340</li>
+  <li>Schubert, E. (1999) “Measuring emotion continuously: Validity and reliability of the two-dimensional emotion-space.” Australian Journal of Psychology 51(3), pp. 154–165.</li>
+</ul>
+
+<h2 id="selected-publications">Selected Publications</h2>
+
+<p>Here are a few of my publications related to this area. Links to PDFs and DOIs can be found on my <a href="/publications/">publications page</a>.</p>
+
+<h3 id="recent-work">Recent work</h3>
+
+<ul>
+  <li>Crocker, R. and Fazekas, G. (2026) “FME-24: A Film, Music, and Emotion Dataset”, <em>International Journal of Multimedia Information Retrieval (IJMIR)</em>, Vol. 15, No. 2, pp. 16. <a href="/files/papers/crocker2026fme24.pdf">PDF</a> <a href="https://doi.org/10.1007/s13735-026-00404-z" class="ext" target="_blank" rel="noopener">DOI</a></li>
+  <li>Ong, L., Crocker, R. and Fazekas, G. (2026) “Emotion-Based Film Music Retrieval with Handcrafted and Deep Models”, <em>International Computer Music Conference (ICMC), 10-16 May, Hamburg, Germany</em>, pp. 263-270. <a href="/files/papers/crocker2026emotion.pdf">PDF</a></li>
+  <li>Crocker, R. and Fazekas, G. (2025) “Feature-Based Modelling of Perceived Emotion in Film Music”, <em>17th International Symposium on Computer Music Multidisciplinary Research (CMMR), 3-7 Nov., London, UK</em>. <a href="/files/papers/crocker2025feature.pdf">PDF</a> <a href="https://doi.org/10.5281/zenodo.17488748" class="ext" target="_blank" rel="noopener">DOI</a></li>
+  <li>Crocker, R. and Fazekas, G. (2024) “Temporal Analysis of Emotion Perception in Film Music: Insights from the FME-24 Dataset”, <em>21st Sound and Music Computing Conference (SMC), 4-6 July, Porto, Portugal</em>. <a href="/files/papers/crocker2024temporal.pdf">PDF</a> <a href="https://doi.org/10.5281/zenodo.14338011" class="ext" target="_blank" rel="noopener">DOI</a></li>
+  <li>Garcia, N., Crocker, R., Del Sette, B. M., Smeraldi, F., Saitis, C., Fazekas, G. and Reiss, J. (2026) “EMORSION: Examining the Impact of Audio Parameters on Emotional Responses and Immersion in Film”, <em>160th Convention of the Audio Engineering Society (AES), Express Paper, 28-30 May, Copenhagen, Denmark</em>. <a href="https://arxiv.org/pdf/2606.18266" class="ext" target="_blank" rel="noopener">PDF</a></li>
+  <li>Crocker, R., Garcia, N., Reiss, J. and Fazekas, G. (2024) “The Sound of Storytelling: An Exploratory Study of Sound Design and Music in Film Drama”, <em>157th Convention of the Audio Engineering Society (AES), Express Paper 302, 8-10 Oct., New York, NY, USA</em>. <a href="/files/papers/crocker2024sound.pdf">PDF</a></li>
+  <li>Zhang, J., Fazekas, G. and Saitis, C. (2023) “Fast Diffusion GAN Model for Symbolic Music Generation Controlled by Emotions”, <em>arXiv preprint arXiv:2310.14040</em>. <a href="https://arxiv.org/pdf/2310.14040" class="ext" target="_blank" rel="noopener">PDF</a> <a href="https://doi.org/10.48550/arXiv.2310.14040" class="ext" target="_blank" rel="noopener">DOI</a></li>
+  <li>Velissaridis, G., Athwal, R., Musharaf, M., Fazekas, G. and Saitis, C. (2025) “Evaluating Foundation Models on Timbre-Related Cognitive Tasks”, <em>1st Workshop on Large Language Models for Music &amp; Audio (LLM4MA) at the 26th International Society for Music Information Retrieval Conference (ISMIR), 26 Sept., Daejeon, South Korea</em>. <a href="/files/papers/velissaridis2025evaluating.pdf">PDF</a></li>
+</ul>
+
+<h3 id="earlier-work-1">Earlier work</h3>
+
+<ul>
+  <li>Saari, P., Fazekas, G., Eerola, T., Barthet, M., Lartillot, O., Sandler, M. (2016) “Genre-Adaptive Semantic Computing and Audio-Based Modelling for Music Mood Annotation” IEEE Transactions on Affective Computing (TAC) Vol. 7, No. 2, pp. 122-135</li>
+  <li>Allik, A., Fazekas, G., Barthet, M., Sandler, M. (2016) “Mymoodplay: an Interactive Mood-Based Music Discovery App” in Proc. of the 2nd Web Audio Conference (WAC), April 4–6, Atlanta, Georgia, USA</li>
+  <li>Barthet, M., Fazekas, G., Allik, A., Thalmann, F., Sandler, M. (2016) “From Interactive to Adaptive Mood-Based Music Listening Experiences in Social or Personal Context” Journal of the Audio Engineering Society Vol. 64, No. 9, pp. 673-682</li>
+  <li>Barthet, M., Fazekas, G., Thalmann, F., Sandler, M., Wiggins, G.A. (2016) “Crossroads: Interactive Music Systems Transforming Performance, Production and Listening” in Proc. ACM Conference on Human Factors in Computing Systems (CHI), May 7–12, San Jose, CA, USA.</li>
+  <li>Barthet, M., Fazekas, G., Allik, A., Sandler, M. (2015) “Moodplay: an Interactive Mood-Based Musical Experience” in Proc. of the ACM Audio Mostly International Conference, 7-9 Oct. Thessaloniki, Greece</li>
+  <li>Fazekas, G., Barthet, M., Sandler, M. (2014) “Novel Methods in Facilitating Audience and Performer Interaction Using the Mood Conductor Framework” in Aramaki, M., Kronland-Martinet, R., Ystad, S. (Eds.) Sound Music and Motion, Lecture Notes In Computer Science (LNCS) Vol. 8905, Springer-Verlag, Heidelberg, Germany</li>
+  <li>Baume, C., Fazekas, G., Barthet, M., Marston, D., Sandler, M. (2014) “Selection of Audio Features for Music Emotion Recognition Using Production Music” in Proc. of the AES 53rd International Conference on Semantic Audio, Jan, 26-29., London, UK</li>
+  <li>Fazekas, G., Barthet, M., Sandler, M. (2013) “The BBC Desktop Jukebox Music Recommendation System: a Large-Scale Trial with Professional Users” in Proc. of the IEEE International Conference on Multimedia and Expo (ICME), 15–19, July, San Jose, CA, USA</li>
+  <li>Kosta, K., Song, Y., Fazekas, G., Sandler, M. (2013) “A Study of Cultural Dependence of Perceived Mood in Greek Music” in Britto, A. S. Jr., Gouyon, F., Dixon, S. (Eds.) Proc. of the 14th International Society for Music Information Retrieval Conference, ISMIR’13, November 4-8, Curitiba, Brazil pp. 317-322</li>
+  <li>Song, Y., Dixon, S., Pearce, M., Fazekas, G. (2013) “Using Tags to Select Stimuli in the Study of Music and Emotion” in Luck, G., Brabant, O. (Eds.) Proc. 3rd International Conference on Music and Emotion (ICME), June 11-15, Jyväskylä, Finland University of Jyväskylä, Department of Music</li>
+  <li>Saari, P., Barthet, M., Fazekas, G., Eerola, T., Sandler, M. (2013) “Semantic Models of Musical Mood: Comparison Between Crowd-Sourced and Curated Editorial Tags” in Proc. of the IEEE International Conference on Multimedia &amp; Expo (ICME2013) International Workshop on Affective Analysis in Multimedia (AAM), 15-19 July 2013, San Jose, CA, USA</li>
+  <li>Saari, P., Eerola, T., Fazekas, G., Barthet, M., Lartillot, O., Sandler, M. (2013) “The Role of Audio and Tags in Music Mood Prediction: a Study Using Semantic Layer Projection” in Britto, A. S. Jr., Gouyon, F., Dixon, S. (Eds.) Proc. of the 14th International Society for Music Information Retrieval Conference, ISMIR’13, November 4-8, Curitiba, Brazil</li>
+  <li>Saari, P., Eerola, T., Fazekas, G., Sandler, M. (2013) “Using Semantic Layer Projection for Enhancing Music Mood Prediction with Audio Features” in Proc. of the Sound and Music Computing Conference (SMC’13), Stockholm, Sweden</li>
+  <li>Barthet, M., Fazekas, G., Sandler, M. (2013) “Music Emotion Recognition: from Content- to Context-Based Models” in Aramaki, M., Barthet, M., Kronland-Martinet, R., Ystad, S. (Eds.) From Sounds to Music and Emotions, Lecture Notes in Computer Science Vol. 7900, pp. 228–252, Springer-Verlag, Heidelberg, Germany.</li>
+  <li>Barthet, M., Marston, D., Baume, C., Fazekas, G., Sandler, M. (2013) “Design and Evaluation of Semantic Mood Models for Music Recommendation Using Editorial Tags” in Britto, A. S. Jr., Gouyon, F., Dixon, S. (Eds.) Proc. of the 14th International Society for Music Information Retrieval Conference, ISMIR’13, November 4-8, Curitiba, Brazil pp. 421-426</li>
+  <li>Barthet, M., Fazekas, G., Sandler, M. (2012) “Multidisciplinary Perspectives on Music Emotion Recognition: Implications for Content and Context-Based Models” in Proc. of the 9th International Symposium on Computer Music Modelling and Retrieval (CMMR’12) 19-22 June, London, UK</li>
+</ul>
+
+  </main>
+  <nav class="toc" aria-label="On this page"><p class="label">On this page</p><div class="toc-links"></div></nav>
+</div>
+</div>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div><p class="label">Contact</p><p><strong>George Fazekas</strong>, Reader in Semantic Audio<br>Centre for Digital Music, Queen Mary University of London, Mile End Road, London E1 4NS<br>george[dot]fazekas@qmul.ac.uk</p>
+</div>
+    <div><p class="label">Elsewhere</p><a href="https://orcid.org/0000-0003-2580-0007" class="ext" target="_blank" rel="noopener">ORCID</a><a href="https://www.linkedin.com/pub/george-fazekas/10/2bb/918" class="ext" target="_blank" rel="noopener">LinkedIn</a><a href="https://c4dm.eecs.qmul.ac.uk/" class="ext" target="_blank" rel="noopener">C4DM</a><a href="http://www.isophonics.net" class="ext" target="_blank" rel="noopener">Isophonics</a></div>
+  </div>
+  <p class="wrap copy">© 2014–2026 George Fazekas · Semantic Audio Lab, Centre for Digital Music · Queen Mary University of London</p>
+</footer>
+
+</body>
+</html>

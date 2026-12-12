@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 844" width="720" height="844" role="img" aria-label="Moodplay system architecture: participants' phones send input to the server's interaction client API; real-time clustering and mood trajectory estimation and the Mood Database (triple store) feed the component client APIs, which exchange data with the Audio Player, Visualisation and Light Controller clients; these drive the PA system, projector and DMX light controller. An Audio Database feeds the Audio Player Client and the server exchanges data with metadata services.">
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1,1 L9,5 L1,9 Z" fill="#a3a1ad" stroke="#a3a1ad" stroke-width="1.4" stroke-linejoin="round"/></marker>
+</defs>
+<style>text{font-family:Inter,system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#e9e7ef;text-anchor:middle} .b{font-weight:600} .m{fill:#a3a1ad} .l{text-anchor:start}</style>
+<rect x="21.0" y="3.5" width="225.6" height="104.8" rx="14" fill="#1c1c23" stroke="#8b8898" stroke-width="1.5"/>
+<text x="133.7" y="62.0" font-size="17" class="b">PA system</text>
+<rect x="257.0" y="3.5" width="224.9" height="104.8" rx="14" fill="#1c1c23" stroke="#8b8898" stroke-width="1.5"/>
+<text x="369.4" y="62.0" font-size="17" class="b">Projector</text>
+<rect x="492.3" y="3.5" width="224.9" height="104.8" rx="14" fill="#1c1c23" stroke="#8b8898" stroke-width="1.5"/>
+<text x="604.8" y="51.6" font-size="17" class="b">DMX Light</text>
+<text x="604.8" y="72.4" font-size="17" class="b">Controller</text>
+<rect x="21.0" y="211.6" width="225.6" height="104.1" rx="14" fill="#1c1c23" stroke="#8b8898" stroke-width="1.5"/>
+<text x="133.7" y="259.4" font-size="17" class="b">Audio Player</text>
+<text x="133.7" y="280.1" font-size="17" class="b">Client</text>
+<rect x="257.0" y="211.6" width="224.9" height="104.1" rx="14" fill="#1c1c23" stroke="#8b8898" stroke-width="1.5"/>
+<text x="369.4" y="259.4" font-size="17" class="b">Visualisation</text>
+<text x="369.4" y="280.1" font-size="17" class="b">Client</text>
+<rect x="492.3" y="211.6" width="224.9" height="104.1" rx="14" fill="#1c1c23" stroke="#8b8898" stroke-width="1.5"/>
+<text x="604.8" y="259.4" font-size="17" class="b">Light Controller</text>
+<text x="604.8" y="280.1" font-size="17" class="b">Client</text>
+<path d="M138.3,210.9 L138.3,129.2 L143.9,129.2 L133.4,109.6 L122.9,129.2 L128.5,129.2 L128.5,210.9 Z" fill="#2a2a33" stroke="#a3a1ad" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M374.3,210.9 L374.3,129.2 L379.9,129.2 L369.4,109.6 L359.0,129.2 L364.5,129.2 L364.5,210.9 Z" fill="#2a2a33" stroke="#a3a1ad" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M609.7,210.9 L609.7,129.2 L615.2,129.2 L604.8,109.6 L594.3,129.2 L599.9,129.2 L599.9,210.9 Z" fill="#2a2a33" stroke="#a3a1ad" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="183.0" y="428.1" width="370.1" height="229.1" rx="16" fill="#1c1c23" stroke="#8b8898" stroke-width="1.5"/>
+<text x="366.6" y="550.7" font-size="18" class="b">Server</text>
+<rect x="223.5" y="429.5" width="289.1" height="32.1" rx="0" fill="#1c1c23" stroke="#8b8898" stroke-width="1.5"/>
+<text x="368.0" y="450.5" font-size="15">component client APIs</text>
+<rect x="231.9" y="623.6" width="289.1" height="33.5" rx="0" fill="#1c1c23" stroke="#8b8898" stroke-width="1.5"/>
+<text x="376.4" y="645.4" font-size="15">interaction client API</text>
+<path d="M183.0,502.7 V577.6 A52.7,9 0 0 0 288.4,577.6 V502.7" fill="#1c1c23" stroke="#8b8898" stroke-width="1.5"/>
+<ellipse cx="235.7" cy="502.7" rx="52.7" ry="9" fill="#1c1c23" stroke="#8b8898" stroke-width="1.5"/>
+<text x="236.0" y="537.5" font-size="12" class="b">Mood</text>
+<text x="236.0" y="552.5" font-size="12" class="b">Database</text>
+<text x="236.0" y="567.5" font-size="12" class="b">(Triple Store)</text>
+<rect x="435.1" y="496.5" width="118.0" height="93.6" rx="0" fill="#1c1c23" stroke="#8b8898" stroke-width="1.5"/>
+<line x1="445.5" y1="496.5" x2="445.5" y2="590.1" stroke="#8b8898" stroke-width="1.5"/>
+<line x1="542.6" y1="496.5" x2="542.6" y2="590.1" stroke="#8b8898" stroke-width="1.5"/>
+<text x="493.7" y="518.6" font-size="12" class="b">Real-time</text>
+<text x="493.7" y="533.1" font-size="12" class="b">clustering</text>
+<text x="493.7" y="547.6" font-size="12" class="b">and mood</text>
+<text x="493.7" y="562.1" font-size="12" class="b">trajectory</text>
+<text x="493.7" y="576.6" font-size="12" class="b">estimation</text>
+<path d="M242.3,493.0 L242.3,478.4 L249.3,478.4 L236.0,463.0 L222.8,478.4 L229.8,478.4 L229.8,493.0 Z" fill="#a3a1ad" stroke="#a3a1ad" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M500.0,495.8 L500.0,478.4 L507.0,478.4 L493.7,463.0 L480.5,478.4 L487.4,478.4 L487.4,495.8 Z" fill="#a3a1ad" stroke="#a3a1ad" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M500.0,622.9 L500.0,606.9 L507.0,606.9 L493.7,591.5 L480.5,606.9 L487.4,606.9 L487.4,622.9 Z" fill="#a3a1ad" stroke="#a3a1ad" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M345.7,426.7 L336.5,406.5 L333.1,411.0 L221.0,325.7 L224.4,321.3 L202.5,317.7 L211.7,337.9 L215.1,333.5 L327.2,418.7 L323.8,423.2 Z" fill="#2a2a33" stroke="#a3a1ad" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M368.7,426.7 L379.2,407.1 L373.6,407.1 L373.6,337.3 L379.2,337.3 L368.7,317.7 L358.3,337.3 L363.8,337.3 L363.8,407.1 L358.3,407.1 Z" fill="#2a2a33" stroke="#a3a1ad" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M392.5,426.7 L414.4,423.1 L411.0,418.7 L522.4,333.5 L525.8,337.9 L534.9,317.7 L513.0,321.3 L516.4,325.7 L405.0,410.9 L401.6,406.5 Z" fill="#2a2a33" stroke="#a3a1ad" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M24.4,439.5 V512.4 A53.1,10 0 0 0 130.6,512.4 V439.5" fill="#1c1c23" stroke="#8b8898" stroke-width="1.5"/>
+<ellipse cx="77.5" cy="439.5" rx="53.1" ry="10" fill="#1c1c23" stroke="#8b8898" stroke-width="1.5"/>
+<text x="77.5" y="478.5" font-size="13.5" class="b">Audio</text>
+<text x="77.5" y="495.0" font-size="13.5" class="b">Database</text>
+<path d="M82.4,428.1 L82.4,338.0 L88.0,338.0 L77.5,318.4 L67.0,338.0 L72.6,338.0 L72.6,428.1 Z" fill="#2a2a33" stroke="#a3a1ad" stroke-width="1.3" stroke-linejoin="round"/>
+<circle cx="43.3" cy="599.2" r="29.3" fill="#8b8898" stroke="#8b8898" stroke-width="3"/>
+<circle cx="69.8" cy="583.1" r="26.5" fill="#8b8898" stroke="#8b8898" stroke-width="3"/>
+<circle cx="104.8" cy="583.1" r="26.5" fill="#8b8898" stroke="#8b8898" stroke-width="3"/>
+<circle cx="127.1" cy="604.1" r="23.0" fill="#8b8898" stroke="#8b8898" stroke-width="3"/>
+<circle cx="97.8" cy="620.1" r="25.1" fill="#8b8898" stroke="#8b8898" stroke-width="3"/>
+<circle cx="57.3" cy="619.4" r="23.7" fill="#8b8898" stroke="#8b8898" stroke-width="3"/>
+<circle cx="78.2" cy="602.0" r="31.4" fill="#8b8898" stroke="#8b8898" stroke-width="3"/>
+<circle cx="43.3" cy="599.2" r="29.3" fill="#1c1c23"/>
+<circle cx="69.8" cy="583.1" r="26.5" fill="#1c1c23"/>
+<circle cx="104.8" cy="583.1" r="26.5" fill="#1c1c23"/>
+<circle cx="127.1" cy="604.1" r="23.0" fill="#1c1c23"/>
+<circle cx="97.8" cy="620.1" r="25.1" fill="#1c1c23"/>
+<circle cx="57.3" cy="619.4" r="23.7" fill="#1c1c23"/>
+<circle cx="78.2" cy="602.0" r="31.4" fill="#1c1c23"/>
+<text x="81.0" y="598.6" font-size="13.5" class="b">metadata</text>
+<text x="81.0" y="615.1" font-size="13.5" class="b">services</text>
+<path d="M149.4,599.2 L162.0,608.3 L162.0,603.4 L169.7,603.4 L169.7,608.3 L182.3,599.2 L169.7,590.1 L169.7,595.0 L162.0,595.0 L162.0,590.1 Z" fill="#2a2a33" stroke="#a3a1ad" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="216.5" y="738.2" width="319.8" height="103.4" rx="16" fill="#1c1c23" stroke="#8b8898" stroke-width="1.5"/>
+<text x="376.4" y="826.6" font-size="18" class="b">Participants</text>
+<rect x="312.2" y="754.2" width="23.7" height="36.3" rx="3" fill="#2c2c36" stroke="#8b8898" stroke-width="1"/>
+<rect x="315.0" y="759.1" width="18.2" height="25.8" rx="1" fill="#4a63b5"/>
+<rect x="331.0" y="757.0" width="21.0" height="32.1" rx="3" fill="#2c2c36" stroke="#8b8898" stroke-width="1"/>
+<rect x="333.8" y="761.9" width="15.4" height="21.6" rx="1" fill="#3f7f8f"/>
+<rect x="352.7" y="752.8" width="25.1" height="37.7" rx="3" fill="#2c2c36" stroke="#8b8898" stroke-width="1"/>
+<rect x="355.5" y="757.7" width="19.6" height="27.2" rx="1" fill="#6b5aa8"/>
+<rect x="384.1" y="755.6" width="19.6" height="32.1" rx="3" fill="#2c2c36" stroke="#8b8898" stroke-width="1"/>
+<rect x="386.9" y="760.5" width="14.0" height="21.6" rx="1" fill="#3f8f6a"/>
+<rect x="400.2" y="754.2" width="21.0" height="34.9" rx="3" fill="#2c2c36" stroke="#8b8898" stroke-width="1"/>
+<rect x="402.9" y="759.1" width="15.4" height="24.4" rx="1" fill="#b58a3a"/>
+<rect x="419.0" y="752.8" width="25.1" height="37.7" rx="3" fill="#2c2c36" stroke="#8b8898" stroke-width="1"/>
+<rect x="421.8" y="757.7" width="19.6" height="27.2" rx="1" fill="#4a63b5"/>
+<path d="M283.7,738.9 L313.4,678.9 L318.5,681.4 L317.7,659.2 L299.7,672.1 L304.7,674.6 L275.0,734.6 Z" fill="#2a2a33" stroke="#a3a1ad" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M381.3,736.8 L381.3,678.8 L386.9,678.8 L376.4,659.2 L365.9,678.8 L371.5,678.8 L371.5,736.8 Z" fill="#2a2a33" stroke="#a3a1ad" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M479.3,734.8 L452.4,675.1 L457.5,672.8 L440.0,659.2 L438.4,681.4 L443.5,679.1 L470.4,738.8 Z" fill="#2a2a33" stroke="#a3a1ad" stroke-width="1.3" stroke-linejoin="round"/>
+</svg>

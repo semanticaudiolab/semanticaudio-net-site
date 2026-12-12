@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440" role="img" aria-label="VamPy architecture: a Vamp host application such as Sonic Visualiser or Sonic Annotator calls VamPy through the Vamp plugin API. VamPy is a single shared library that translates function calls, infers and converts data types, and provides the Vamp data types as a Python extension module. It embeds and extends the Python interpreter, which runs VamPy plugin scripts that can use NumPy, SciPy and other Python libraries.">
+<defs><marker id="av" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 L2.2,5 Z" fill="#a3a1ad"/></marker></defs>
+<style>text{font-family:Inter,system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#e9e7ef;font-size:14px;text-anchor:middle} .t{font-size:16px;font-weight:600} .s{font-size:13px} .m{fill:#a3a1ad;font-size:12.5px} .b{text-anchor:start}</style>
+<rect width="720" height="440" fill="#111114"/>
+<rect x="160" y="16" width="400" height="58" rx="12" fill="#1b2230" stroke="#7f95bf" stroke-width="1.5"/>
+<text class="t" x="360" y="41">Vamp host application</text>
+<text class="m" x="360" y="61">e.g. Sonic Visualiser, Sonic Annotator</text>
+<path d="M360,76 L360,108" stroke="#a3a1ad" stroke-width="2" marker-end="url(#av)"/>
+<text class="m b" x="372" y="97">Vamp plugin API (C++)</text>
+<rect x="40" y="114" width="640" height="122" rx="12" fill="#2a1f3a" stroke="#a77bf0" stroke-width="1.5"/>
+<text class="t" x="360" y="140">VamPy: one shared library (vampy.so / .dylib / .dll)</text>
+<rect x="60" y="156" width="190" height="62" rx="6" fill="#1c1c23" stroke="#8b8898"/>
+<text class="s" x="155" y="183">Function call</text><text class="s" x="155" y="201">translation</text>
+<rect x="265" y="156" width="190" height="62" rx="6" fill="#1c1c23" stroke="#8b8898"/>
+<text class="s" x="360" y="183">Dynamic type inference</text><text class="s" x="360" y="201">and conversion</text>
+<rect x="470" y="156" width="190" height="62" rx="6" fill="#1c1c23" stroke="#8b8898"/>
+<text class="s" x="565" y="183">Vamp data types</text><text class="s" x="565" y="201">(vampy extension module)</text>
+<path d="M250,238 L250,270" stroke="#a3a1ad" stroke-width="2" marker-end="url(#av)"/>
+<path d="M470,270 L470,238" stroke="#a3a1ad" stroke-width="2" marker-end="url(#av)"/>
+<text class="m" x="190" y="259">Embedding API</text>
+<text class="m" x="530" y="259">Extension API</text>
+<rect x="160" y="276" width="400" height="54" rx="12" fill="#1b2230" stroke="#7f95bf" stroke-width="1.5"/>
+<text class="t" x="360" y="308">Python interpreter (embedded)</text>
+<path d="M360,332 L360,362" stroke="#a3a1ad" stroke-width="2" marker-end="url(#av)"/>
+<rect x="110" y="368" width="500" height="58" rx="12" fill="#1f2a22" stroke="#5fd38d" stroke-width="1.5"/>
+<text class="t" x="360" y="393">VamPy plugins: Python scripts (.py)</text>
+<text class="m" x="360" y="413">using NumPy, SciPy and other Python libraries</text>
+</svg>

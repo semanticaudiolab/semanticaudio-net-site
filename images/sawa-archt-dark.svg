@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 705 545" width="705" height="545" role="img" aria-label="SAWA architecture: a web application client exchanges data with the server over HTTP (HTML, RDF data to the client; audio and configuration to the server). The server, holding session data, mappings and a parameter repository, queries an RDF store with SPARQL, sends RDF configuration to the computation engine and receives analysis results described with the Audio Feature Ontology. The computation engine runs plugin libraries described by the Vamp Plugin Ontology, whose code the server provides.">
+<defs>
+<marker id="af" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0.5 L10,5 L0,9.5 L2.2,5 Z" fill="#a3a1ad"/></marker>
+</defs>
+<style>text{font-family:Inter,system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#e9e7ef;font-size:14px;text-anchor:middle} .t{font-size:16px;font-weight:600} .s{font-size:13px} .e{text-anchor:end} .b{text-anchor:start}</style>
+<rect x="230" y="8" width="300" height="72" rx="12" fill="#1b2230" stroke="#7f95bf" stroke-width="1.5"/>
+<text class="t" x="380" y="50">Web Application / Client</text>
+<path d="M340,157 A15,15 0 0 1 333,128 A19,19 0 0 1 362,106 A23,23 0 0 1 404,106 A18,18 0 0 1 428,128 A15,15 0 0 1 420,157 Z" fill="#1c1c23" stroke="#8b8898" stroke-width="1.5" stroke-linejoin="round"/>
+<text class="s" x="380" y="140">HTTP</text>
+<path d="M250,180 C226,146 238,108 280,88" fill="none" stroke="#a3a1ad" stroke-width="2" marker-end="url(#af)"/>
+<text class="e" x="220" y="104">HTML,</text>
+<text class="e" x="220" y="121">RDF</text>
+<text class="e" x="220" y="138">DATA</text>
+<text class="e" x="220" y="155">etc...</text>
+<path d="M500,86 C530,112 526,156 482,178" fill="none" stroke="#a3a1ad" stroke-width="2" marker-end="url(#af)"/>
+<text class="b" x="534" y="112">Audio,</text>
+<text class="b" x="534" y="129">Config.</text>
+<text class="b" x="534" y="146">etc..</text>
+<rect x="225" y="184" width="305" height="104" rx="12" fill="#1b2230" stroke="#7f95bf" stroke-width="1.5"/>
+<text class="t" x="377.5" y="212">Server</text>
+<rect x="242" y="226" width="271" height="52" rx="4" fill="#1c1c23" stroke="#8b8898" stroke-width="1"/>
+<text class="s" x="287" y="247">Session</text>
+<text class="s" x="287" y="263">Data</text>
+<text class="s" x="378" y="255">Mappings</text>
+<text class="s" x="466" y="247">Parameter</text>
+<text class="s" x="466" y="263">Repository</text>
+<rect x="8" y="180" width="94" height="92" rx="4" fill="#1d2a40" stroke="#8fa6d4" stroke-width="1.2" opacity="0.6"/>
+<rect x="15" y="187" width="94" height="92" rx="4" fill="#1d2a40" stroke="#8fa6d4" stroke-width="1.5"/>
+<path d="M30,204 L30,262 A32.0,7 0 0 0 94,262 L94,204" fill="#1c1c23" stroke="#e9e7ef" stroke-width="1.5"/>
+<ellipse cx="62.0" cy="204" rx="32.0" ry="7" fill="#1c1c23" stroke="#e9e7ef" stroke-width="1.5"/>
+<text class="s" x="62" y="234">RDF</text>
+<text class="s" x="62" y="250">store</text>
+<path d="M222,210 C192,190 150,188 118,204" fill="none" stroke="#a3a1ad" stroke-width="2" marker-end="url(#af)"/>
+<path d="M118,258 C150,276 192,274 222,256" fill="none" stroke="#a3a1ad" stroke-width="2" marker-end="url(#af)"/>
+<text x="168" y="236">SPARQL</text>
+<rect x="138" y="302" width="52" height="56" rx="3" fill="#3a3122" stroke="#cdae72" stroke-width="1.5"/>
+<rect x="132" y="295" width="58" height="14" rx="7" fill="#3a3122" stroke="#cdae72" stroke-width="1.5"/>
+<rect x="138" y="351" width="58" height="14" rx="7" fill="#3a3122" stroke="#cdae72" stroke-width="1.5"/>
+<line x1="147" y1="316.0" x2="181" y2="316.0" stroke="#cdae72" stroke-width="1.3"/>
+<line x1="147" y1="323.5" x2="181" y2="323.5" stroke="#cdae72" stroke-width="1.3"/>
+<line x1="147" y1="331.0" x2="181" y2="331.0" stroke="#cdae72" stroke-width="1.3"/>
+<line x1="147" y1="338.5" x2="181" y2="338.5" stroke="#cdae72" stroke-width="1.3"/>
+<line x1="147" y1="346.0" x2="169" y2="346.0" stroke="#cdae72" stroke-width="1.3"/>
+<text x="170" y="390">Audio</text>
+<text x="170" y="407">Feature</text>
+<text x="170" y="424">Ontology</text>
+<rect x="545" y="296" width="52" height="52" rx="3" fill="#3a3122" stroke="#cdae72" stroke-width="1.5"/>
+<rect x="539" y="289" width="58" height="14" rx="7" fill="#3a3122" stroke="#cdae72" stroke-width="1.5"/>
+<rect x="545" y="341" width="58" height="14" rx="7" fill="#3a3122" stroke="#cdae72" stroke-width="1.5"/>
+<line x1="554" y1="310.0" x2="588" y2="310.0" stroke="#cdae72" stroke-width="1.3"/>
+<line x1="554" y1="316.5" x2="588" y2="316.5" stroke="#cdae72" stroke-width="1.3"/>
+<line x1="554" y1="323.0" x2="588" y2="323.0" stroke="#cdae72" stroke-width="1.3"/>
+<line x1="554" y1="329.5" x2="588" y2="329.5" stroke="#cdae72" stroke-width="1.3"/>
+<line x1="554" y1="336.0" x2="576" y2="336.0" stroke="#cdae72" stroke-width="1.3"/>
+<text x="578" y="378">Vamp Plugin</text>
+<text x="578" y="395">Ontology</text>
+<path d="M248,402 C230,360 244,318 282,296" fill="none" stroke="#a3a1ad" stroke-width="2" marker-end="url(#af)"/>
+<text class="b" x="300" y="330">Analysis</text>
+<text class="b" x="300" y="347">Results</text>
+<text x="380" y="318">RDF</text>
+<path d="M478,294 C522,316 524,370 486,398" fill="none" stroke="#a3a1ad" stroke-width="2" marker-end="url(#af)"/>
+<text class="e" x="476" y="334">Config.</text>
+<rect x="225" y="408" width="465" height="128" rx="22" fill="#1b2230" stroke="#7f95bf" stroke-width="1.5"/>
+<text class="t" x="392" y="478">Computation Engine</text>
+<path d="M264.0,494.8 L266.5,497.2 L265.7,499.2 L262.2,499.1 L261.1,500.2 L261.2,503.7 L259.2,504.5 L256.8,502.0 L255.2,502.0 L252.8,504.5 L250.8,503.7 L250.9,500.2 L249.8,499.1 L246.3,499.2 L245.5,497.2 L248.0,494.8 L248.0,493.2 L245.5,490.8 L246.3,488.8 L249.8,488.9 L250.9,487.8 L250.8,484.3 L252.8,483.5 L255.2,486.0 L256.8,486.0 L259.2,483.5 L261.2,484.3 L261.1,487.8 L262.2,488.9 L265.7,488.8 L266.5,490.8 L264.0,493.2 Z" fill="none" stroke="#a3a1ad" stroke-width="1.3" stroke-linejoin="round"/>
+<circle cx="256" cy="494" r="3.5" fill="none" stroke="#a3a1ad" stroke-width="1.3"/>
+<path d="M286.0,514.9 L288.6,517.4 L287.8,519.5 L284.2,519.7 L283.1,521.1 L283.5,524.6 L281.5,525.8 L278.6,523.7 L276.9,524.0 L274.9,527.0 L272.6,526.6 L271.8,523.1 L270.3,522.2 L266.8,523.2 L265.4,521.5 L266.9,518.2 L266.3,516.6 L263.0,515.1 L263.0,512.9 L266.3,511.4 L266.9,509.8 L265.4,506.5 L266.8,504.8 L270.3,505.8 L271.8,504.9 L272.6,501.4 L274.9,501.0 L276.9,504.0 L278.6,504.3 L281.5,502.2 L283.5,503.4 L283.1,506.9 L284.2,508.3 L287.8,508.5 L288.6,510.6 L286.0,513.1 Z" fill="none" stroke="#a3a1ad" stroke-width="1.3" stroke-linejoin="round"/>
+<circle cx="276" cy="514" r="4" fill="none" stroke="#a3a1ad" stroke-width="1.3"/>
+<rect x="540" y="428" width="132" height="88" rx="3" fill="#1c1c23" stroke="#8b8898" stroke-width="1.5"/>
+<rect x="526" y="446" width="30" height="14" rx="2" fill="#1c1c23" stroke="#8b8898" stroke-width="1.5"/>
+<rect x="526" y="476" width="30" height="14" rx="2" fill="#1c1c23" stroke="#8b8898" stroke-width="1.5"/>
+<text class="t" x="613" y="468">Plugin</text>
+<text class="t" x="613" y="488">Libraries</text>
+<path d="M533,200 C640,196 702,300 645.4,413.3" fill="none" stroke="#8b8898" stroke-width="2" stroke-dasharray="3 4"/>
+<path d="M651.6,416.4 L640.0,424.0 L639.1,410.1 Z" fill="#111114" stroke="#a3a1ad" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="590" y="203" transform="rotate(14 590 203)" style="fill:#a3a1ad;font-weight:600">Code</text>
+</svg>

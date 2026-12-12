@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 518" width="740" height="518" role="img" aria-label="Moodplay ontology: mood:Track is a subclass of mo:Track (itself a subclass of mo:MusicManifestation), links to MusicBrainz via mo:musicbrainz_guid, to mood:AudioFile via mo:available_as, to mood:Coordinates via mood:coordinates and to muto:Tagging via mood:has_taggings; mood:AudioFile is a subclass of mo:AudioFile (subclass of mo:MusicItem) with mood:filename xsd:string; mood:Coordinates has mood:valence, mood:arousal and mood:dominance xsd:float values; muto:Tagging has muto:has_tag muto:Tag.">
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1,1 L9,5 L1,9 Z" fill="#a3a1ad" stroke="#a3a1ad" stroke-width="1.4" stroke-linejoin="round"/></marker>
+</defs>
+<style>text{font-family:Inter,system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#e9e7ef;text-anchor:middle} .b{font-weight:600} .m{fill:#a3a1ad} .l{text-anchor:start}</style>
+<text x="24.2" y="26.0" font-size="12.5" class="l">prefix mo: &lt;http://purl.org/ontology/mo/&gt; .</text>
+<text x="24.2" y="43.0" font-size="12.5" class="l">prefix mood: &lt;http://sovarr.c4dm.eecs.qmul.ac.uk/moodplay/&gt; .</text>
+<text x="24.2" y="60.0" font-size="12.5" class="l">prefix muto: &lt;http://purl.org/muto/core#&gt; .</text>
+<ellipse cx="580.3" cy="48.5" rx="99.1" ry="17.6" fill="#1e2944" stroke="#7f9fe6" stroke-width="1.7"/>
+<text x="580.3" y="53.3" font-size="13.5" class="b">mo:MusicManifestation</text>
+<ellipse cx="580.3" cy="139.9" rx="52.9" ry="17.6" fill="#1e2944" stroke="#7f9fe6" stroke-width="1.7"/>
+<text x="580.3" y="144.7" font-size="13.5" class="b">mo:Track</text>
+<ellipse cx="580.3" cy="229.0" rx="63.9" ry="19.8" fill="#16342e" stroke="#5fc9ae" stroke-width="1.7"/>
+<text x="580.3" y="233.9" font-size="13.5" class="b">mood:Track</text>
+<ellipse cx="128.8" cy="118.9" rx="68.3" ry="17.6" fill="#1e2944" stroke="#7f9fe6" stroke-width="1.7"/>
+<text x="128.8" y="123.8" font-size="13.5" class="b">mo:MusicItem</text>
+<ellipse cx="128.8" cy="211.4" rx="63.9" ry="17.6" fill="#1e2944" stroke="#7f9fe6" stroke-width="1.7"/>
+<text x="128.8" y="216.3" font-size="13.5" class="b">mo:AudioFile</text>
+<ellipse cx="128.8" cy="312.7" rx="81.5" ry="19.8" fill="#16342e" stroke="#5fc9ae" stroke-width="1.7"/>
+<text x="128.8" y="317.6" font-size="13.5" class="b">mood:AudioFile</text>
+<ellipse cx="382.1" cy="363.4" rx="92.5" ry="19.8" fill="#16342e" stroke="#5fc9ae" stroke-width="1.7"/>
+<text x="382.1" y="368.3" font-size="13.5" class="b">mood:Coordinates</text>
+<ellipse cx="621.1" cy="359.0" rx="63.9" ry="18.7" fill="#332c16" stroke="#d4b660" stroke-width="1.7"/>
+<text x="621.1" y="363.8" font-size="13.5" class="b">muto:Tagging</text>
+<ellipse cx="621.1" cy="471.3" rx="52.9" ry="17.6" fill="#332c16" stroke="#d4b660" stroke-width="1.7"/>
+<text x="621.1" y="476.2" font-size="13.5" class="b">muto:Tag</text>
+<ellipse cx="128.8" cy="407.4" rx="48.5" ry="12.1" fill="#1c1c23" stroke="#8b8898" stroke-width="1.7"/>
+<text x="128.8" y="411.8" font-size="12">xsd:string</text>
+<ellipse cx="219.1" cy="432.8" rx="41.8" ry="12.1" fill="#1c1c23" stroke="#8b8898" stroke-width="1.7"/>
+<text x="219.1" y="437.1" font-size="12">xsd:float</text>
+<ellipse cx="349.1" cy="480.1" rx="41.8" ry="12.1" fill="#1c1c23" stroke="#8b8898" stroke-width="1.7"/>
+<text x="349.1" y="484.4" font-size="12">xsd:float</text>
+<ellipse cx="509.9" cy="464.7" rx="41.8" ry="12.1" fill="#1c1c23" stroke="#8b8898" stroke-width="1.7"/>
+<text x="509.9" y="469.0" font-size="12">xsd:float</text>
+<rect x="270.9" y="98.0" width="123.3" height="50.7" rx="4" fill="#29233f" stroke="#a08ddb" stroke-width="1.7"/>
+<text x="332.6" y="128.4" font-size="14" class="b">MusicBrainz</text>
+<path d="M580.3,122.2 L580.3,67.7" fill="none" stroke="#a3a1ad" stroke-width="1.5" marker-end="url(#ah)"/>
+<rect x="523.8" y="85.3" width="113.0" height="18.8" fill="#111114"/>
+<text x="580.3" y="99.2" font-size="12.5" class="m">rdfs:subClassOf</text>
+<path d="M580.3,209.2 L580.3,159.1" fill="none" stroke="#a3a1ad" stroke-width="1.5" marker-end="url(#ah)"/>
+<rect x="538.1" y="177.8" width="113.0" height="18.8" fill="#111114"/>
+<text x="594.6" y="191.7" font-size="12.5" class="m">rdfs:subClassOf</text>
+<path d="M542.8,213.0 L393.4,149.3" fill="none" stroke="#a3a1ad" stroke-width="1.5" marker-end="url(#ah)"/>
+<rect x="383.2" y="161.3" width="141.0" height="18.8" fill="#111114"/>
+<text x="453.7" y="175.2" font-size="12.5" class="m">mo:musicbrainz_guid</text>
+<path d="M128.8,193.8 L128.8,138.2" fill="none" stroke="#a3a1ad" stroke-width="1.5" marker-end="url(#ah)"/>
+<rect x="72.3" y="156.9" width="113.0" height="18.8" fill="#111114"/>
+<text x="128.8" y="170.8" font-size="12.5" class="m">rdfs:subClassOf</text>
+<path d="M128.8,292.9 L128.8,230.7" fill="none" stroke="#a3a1ad" stroke-width="1.5" marker-end="url(#ah)"/>
+<rect x="72.3" y="256.0" width="113.0" height="18.8" fill="#111114"/>
+<text x="128.8" y="269.9" font-size="12.5" class="m">rdfs:subClassOf</text>
+<path d="M525.5,239.2 L195.3,300.4" fill="none" stroke="#a3a1ad" stroke-width="1.5" marker-end="url(#ah)"/>
+<rect x="293.7" y="252.7" width="113.0" height="18.8" fill="#111114"/>
+<text x="350.2" y="266.6" font-size="12.5" class="m">mo:available_as</text>
+<path d="M553.7,247.1 L411.4,343.6" fill="none" stroke="#a3a1ad" stroke-width="1.5" marker-end="url(#ah)"/>
+<rect x="415.7" y="285.7" width="120.0" height="18.8" fill="#111114"/>
+<text x="475.7" y="299.6" font-size="12.5" class="m">mood:coordinates</text>
+<path d="M586.5,248.8 L614.7,338.8" fill="none" stroke="#a3a1ad" stroke-width="1.5" marker-end="url(#ah)"/>
+<rect x="573.0" y="281.3" width="127.0" height="18.8" fill="#111114"/>
+<text x="636.5" y="295.2" font-size="12.5" class="m">mood:has_taggings</text>
+<path d="M128.8,332.6 L128.8,393.7" fill="none" stroke="#a3a1ad" stroke-width="1.5" marker-end="url(#ah)"/>
+<rect x="79.3" y="354.0" width="99.0" height="18.8" fill="#111114"/>
+<text x="128.8" y="367.9" font-size="12.5" class="m">mood:filename</text>
+<path d="M621.1,377.7 L621.1,452.0" fill="none" stroke="#a3a1ad" stroke-width="1.5" marker-end="url(#ah)"/>
+<rect x="575.1" y="405.8" width="92.0" height="18.8" fill="#111114"/>
+<text x="621.1" y="419.6" font-size="12.5" class="m">muto:has_tag</text>
+<path d="M340.5,381.1 L244.2,422.1" fill="none" stroke="#a3a1ad" stroke-width="1.5" marker-end="url(#ah)"/>
+<rect x="229.3" y="389.3" width="92.0" height="18.8" fill="#111114"/>
+<text x="275.3" y="403.1" font-size="12.5" class="m">mood:valence</text>
+<path d="M376.5,383.2 L352.9,466.5" fill="none" stroke="#a3a1ad" stroke-width="1.5" marker-end="url(#ah)"/>
+<rect x="317.4" y="415.7" width="92.0" height="18.8" fill="#111114"/>
+<text x="363.4" y="429.6" font-size="12.5" class="m">mood:arousal</text>
+<path d="M406.2,382.5 L494.2,452.3" fill="none" stroke="#a3a1ad" stroke-width="1.5" marker-end="url(#ah)"/>
+<rect x="431.5" y="397.0" width="106.0" height="18.8" fill="#111114"/>
+<text x="484.5" y="410.8" font-size="12.5" class="m">mood:dominance</text>
+</svg>

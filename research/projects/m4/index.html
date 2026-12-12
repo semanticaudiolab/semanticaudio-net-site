@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head><script>document.documentElement.className+=" js"</script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>M4 · George Fazekas</title>
+<meta name="description" content="Mood-based music recommendation at scale, with the BBC and I Like Music.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="/images/favicon-venn-180.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/theme/assets/css/main.css?v=1797068351">
+<script defer src="/theme/assets/js/main.js?v=1797068351"></script>
+</head>
+<body class="layout-page page-research-projects-m4" data-base="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="/"><span class="brand-mark">◐</span><span class="brand-text"><span class="brand-name">George Fazekas</span><span class="brand-lab">Semantic Audio Lab</span></span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main"><div class="nav-item">
+        <a href="/"><span class="home-icon" aria-hidden="true">⌂</span> Home</a></div><div class="nav-item has-menu">
+        <a href="/research/" class="active" aria-current="page">Research</a><div class="menu"><div class="menu-col"><p class="side-title">Research areas</p><div class="menu-links"><a href="/research/semantic-audio/">Semantic Audio</a><a href="/research/generative-music/">Generative Music</a><a href="/research/assistive-music-making/">Assistive Music Making</a><a href="/research/neural-audio/">Neural Audio and Signal Processing</a><a href="/research/music-mood/">Music and Mood</a><a href="/research/ontology/">Ontologies and Knowledge Representation</a></div></div><div class="menu-col"><p class="side-title">Activities</p><div class="menu-links"><a href="/research/partnerships/">Industry Partnerships</a><a href="/research/service/">Service and Conference Organisation</a><a href="/research/conferences/">Talks and Panels</a><a href="/research/awards/">Awards and Prizes</a><a href="/research/phd-topics/">PhD Topics and Funding</a><a href="/people/">People</a></div></div><div class="menu-col"><p class="side-title">Projects</p><div class="menu-links"><a href="/research/projects/raeng-fellowship/">Knowledge-driven Deep Learning for Music Informatics</a><a href="/research/projects/aim-cdt/">AIM CDT</a><a href="/research/projects/smart-eq/">Smart EQ</a><a href="/research/projects/controllable-music-generation/">Controllable Music Generation</a><a href="/research/projects/beyond-supervised-learning/">Beyond Supervised Learning</a><a href="/research/projects/assistive-loop-generation/">Assistive Loop Generation</a><a href="/research/projects/intelligent-audio-editing/">Intelligent Audio Editing</a><a href="/research/projects/smart-channel-strip/">Smart Channel Strip</a></div><a class="menu-more" href="/research/#projects">All projects →</a></div></div></div><div class="nav-item">
+        <a href="/teaching/">Teaching</a></div><div class="nav-item">
+        <a href="/people/">People</a></div><div class="nav-item has-menu">
+        <a href="/software/">Resources</a><div class="menu"><div class="menu-col"><p class="side-title">Software</p><div class="menu-links"><a href="/software/sv-in-the-daw/">Sonic Visualiser in the DAW</a><a href="/software/moodplay/">Moodplay</a><a href="/software/moodconductor/">MoodConductor</a><a href="/software/sawa/">SAWA Framework</a><a href="/software/sawa-fe/">SAWA Feature Extractor</a><a href="/software/sawa-rec/">SAWA Recommender</a><a href="/software/tempest/">SAWA TempEst</a><a href="/software/semanticompressor/">SemantiCompressor</a><a href="/software/vampy/">VamPy: Vamp Plugins in Python</a><a href="/software/">Software overview</a></div></div><div class="menu-col"><p class="side-title">Datasets</p><div class="menu-links"><a href="/datasets/#wasabi-similarity" class="anchor">WASABI similarity graphs</a><a href="/datasets/#functional-episodes" class="anchor">Functional Episodes</a><a href="/datasets/#diffvox" class="anchor">DiffVox presets</a><a href="/datasets/#fme-24" class="anchor">FME-24</a><a href="/datasets/#muchomusic" class="anchor">MuChoMusic</a><a href="/datasets/#jazzvar" class="anchor">JAZZVAR</a><a href="/datasets/#song-describer" class="anchor">Song Describer</a><a href="/datasets/#gender-coded-sound" class="anchor">Gender-coded sound</a><a href="/datasets/">All datasets</a></div></div><div class="menu-col"><p class="side-title">Ontologies</p><div class="menu-links"><a href="/ontologies/#music-ontology" class="anchor">Music Ontology</a><a href="/ontologies/#audiocommons" class="anchor">AudioCommons Ontology</a><a href="/ontologies/#studio" class="anchor">Studio Ontology</a><a href="/ontologies/#multitrack" class="anchor">Multitrack Ontology</a><a href="/ontologies/#temperament" class="anchor">Temperament Ontology</a><a href="/ontologies/#audio-features" class="anchor">Audio Features Ontology</a><a href="/ontologies/#audio-effects" class="anchor">Audio Effects Ontology (AUFX-O)</a><a href="/ontologies/#calma" class="anchor">CALMA Vocabulary</a><a href="/ontologies/#mobile-audio" class="anchor">Mobile Audio Ontology</a><a href="/ontologies/#instrument-taxonomies" class="anchor">Musical Instrument Taxonomies</a><a href="/ontologies/">All ontologies</a></div></div></div></div><div class="nav-item">
+        <a href="/publications/">Publications</a></div><div class="nav-item">
+        <a href="/news/">News</a></div><div class="nav-item">
+        <a href="/about/">About</a></div></nav>
+  </div>
+</header>
+
+<div id="main"><div class="wrap page-grid with-side"><aside class="sidenav" aria-label="Section menu"><div class="side-block">
+    <p class="side-title">Overview</p>
+    <div class="side-links"><a href="/research/" data-inplace>Research overview</a></div>
+  </div><div class="side-block">
+    <p class="side-title">Research areas</p>
+    <div class="side-links"><a href="/research/semantic-audio/" data-inplace>Semantic Audio</a><a href="/research/generative-music/" data-inplace>Generative Music</a><a href="/research/assistive-music-making/" data-inplace>Assistive Music Making</a><a href="/research/neural-audio/" data-inplace>Neural Audio and Signal Processing</a><a href="/research/music-mood/" data-inplace>Music and Mood</a><a href="/research/ontology/" data-inplace>Ontologies and Knowledge Representation</a></div>
+  </div><div class="side-block">
+    <p class="side-title">Activities</p>
+    <div class="side-links"><a href="/research/partnerships/" data-inplace>Industry Partnerships</a><a href="/research/service/" data-inplace>Service and Conference Organisation</a><a href="/research/conferences/" data-inplace>Talks and Panels</a><a href="/research/awards/" data-inplace>Awards and Prizes</a><a href="/research/phd-topics/" data-inplace>PhD Topics and Funding</a><a href="/people/" data-inplace>People</a></div>
+  </div><div class="side-block">
+    <p class="side-title">Projects</p>
+    <div class="side-links"><a href="/research/projects/raeng-fellowship/" data-inplace>Knowledge-driven Deep Learning for Music Informatics</a><a href="/research/projects/aim-cdt/" data-inplace>AIM CDT</a><a href="/research/projects/smart-eq/" data-inplace>Smart EQ</a><a href="/research/projects/controllable-music-generation/" data-inplace>Controllable Music Generation</a><a href="/research/projects/beyond-supervised-learning/" data-inplace>Beyond Supervised Learning</a><a href="/research/projects/assistive-loop-generation/" data-inplace>Assistive Loop Generation</a><a href="/research/projects/intelligent-audio-editing/" data-inplace>Intelligent Audio Editing</a><a href="/research/projects/smart-channel-strip/" data-inplace>Smart Channel Strip</a><a href="/research/projects/revamp/" data-inplace>ReVamp</a><a href="/research/projects/music-language-models/" data-inplace>Music-Language Models</a><a href="/research/projects/optical-music-recognition/" data-inplace>Optical Music Recognition</a><a href="/research/projects/perceptual-music-understanding/" data-inplace>Perceptual End-to-End Learning</a><a href="/research/projects/fast/" data-inplace>FAST-IMPACt</a><a href="/research/projects/audiocommons/" data-inplace>Audio Commons</a><a href="/research/projects/intelligentfx/" data-inplace>IntelligentFX</a><a href="/research/projects/m4/" data-inplace class="active" aria-current="page">M4</a><a href="/research/projects/sovarr/" data-inplace>SOVARR</a><a href="/research/projects/safe/" data-inplace>SAFE</a><a href="/research/projects/calma/" data-inplace>CALMA</a><a href="/research/projects/ai-music-china-uk/" data-inplace>AI & Music China–UK</a><a href="/research/projects/music/" data-inplace>MUSIC</a></div>
+  </div></aside>
+<main id="content" class="prose"><p class="crumbs"><a href="/">Home</a> / <a href="/research/">Research</a> / <a href="/research/#projects">Projects</a></p><h1>M4</h1><div class="project-facts"><p class="pf-title">Making Musical Mood Metadata (M4)</p><dl><div><dt>Years</dt><dd>2011–2013 <span class="chip">Completed</span></dd></div><div><dt>Role</dt><dd>Researcher; co-author of the bid (PI: Mark Sandler)</dd></div><div><dt>Funder</dt><dd>Technology Strategy Board (Innovate UK) <span class="pf-grant">(TS/J002283/1)</span></dd></div><div><dt>Partners</dt><dd>BBC, I Like Music</dd></div></dl>
+</div>
+<p>Making Musical Mood Metadata</p>
+
+<p>I contributed to the <a href="https://gtr.ukri.org/projects?ref=101040" class="ext" target="_blank" rel="noopener">Making Musical Mood Metadata (M4)</a> project by building an audio-based recommendation system for professional users that scales over a million tracks. I also conducted research on music mood analysis using both expert music tags and folksonomies as well as audio content analysis. You can read more about my <a href="/research/music-mood/">research into the relation between music and mood here</a>.</p>
+
+<h2 id="objectives">Objectives</h2>
+
+<p>The aim of this project was to create new tools for music recommendation by harnessing metadata to create semantically enhanced interfaces and more focussed music search tools. This was achieved by leveraging machine intelligence to semantically analyse content to manage large music archives. This project moved beyond the state of the art by looking at mood metadata that is independent of personal tastes and with a focus on professional (as opposed to casual/recreational) users who have very specific requirements. This project was completed in collaboration with the <a href="http://www.bbc.co.uk/rd/projects/making-musical-mood-metadata" class="ext" target="_blank" rel="noopener">BBC R&amp;D</a> and <a href="https://web.ilikemusic.com/" class="ext" target="_blank" rel="noopener">iLikeMusic (ILM)</a>.</p>
+
+<p>Our main motivations included:</p>
+
+<ul>
+  <li>Assisting media and broadcast producers to find relevant tracks in film/documentary or radio programme production.</li>
+  <li>Finding <em>sound alikes</em> (e.g. a track that sounds like ‘Someone Like You’ by Adele).</li>
+  <li>Query music by mood (e.g. “some happy music for a children’s tv programme”).</li>
+  <li>Creating bridges between commercial and production music (i.e. propagate expert tags from commercial music to production music).</li>
+</ul>
+
+<h2 id="experiments-and-outcomes">Experiments and Outcomes</h2>
+
+<p>As a first step I built a command line tool that interacts with ILM’s relational database and Web interface called Desktop DJ. This would take the ID of a seed track and return the IDs of recommended tracks. The tool employs a similarity search algorithm (based on SoundBite) that uses Mel-Frequency Cepstral Coefficients (MFCCs) with certain modifications such as thresholding low-energy frames. It also improves on an algorithm I developed for <a href="/software/sawa-rec/">SAWA-recommender</a> to scale the search. This is based on a type of Neural Network called <a href="http://www.scholarpedia.org/article/Kohonen_network" class="ext" target="_blank" rel="noopener">Self-Organising Feature Map (SOFM)</a> and hierarchical clustering. This reduces search time by two orders of magnitudes for 1M tracks. Training has to be conducted in advance on the whole collection but the system can be updated when new tracks are injected. Examples of the command line and user interfaces are shown below.</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>$ python recommender.py --seed 32400-03 -n 20 2&gt; /dev/null
+32400-3
+17771-3
+1866-4
+331149-9
+52872-3
+...
+</code></pre></div></div>
+
+<p>M4 Recommender engine (command line interface)</p>
+
+<p>Various metadata based filtering options were included so we can cater for use cases where e.g. instrumental tracks, or tracks with vocals or tracks from the same album, or tracks with different edits must be excluded from the search.</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>$ python recommender.py -h
+Usage: recommender.py [options]
+
+Options:
+  -h, --help            show this help message and exit
+  -u USER, --user=USER  user name
+  -s SEED, --seed=SEED  seed song compound key: album_id-track_no
+  -n NUMR, --numr=NUMR  number of recommendations (default = 50)
+  -w FILE, --writefile=FILE
+                        output file (default = stdout)
+  -i INDEX, --index=INDEX
+                        generate index
+  -p, --profile         profile execution
+  -r PROFFUNC, --profile-function=PROFFUNC
+                        profile a given function or method
+  -l LOGLEVEL, --logging=LOGLEVEL
+                        Choose logging level.
+  -f FILTER, --filter=FILTER
+		Filter options: {a|b|s|v|d} a: exclude seed song
+		album, b: exclude seed song artist, s: exclude seed
+		song,   v: exclude versions of the seed song,  d:
+		exclude duplicate songs from different albums
+</code></pre></div></div>
+
+<p>M4 Recommender engine (command line options)</p>
+
+<p>ILM then connected the recommender engine with the Web-based Desktop Jukebox tool and we conducted a trial run of over 1000 professional searches in various use cases, in which the system was assessed very favourably.</p>
+
+<figure class="img"><img src="/images/bbcdj.png" alt="BBC Desktop DJ" /><figcaption>BBC Desktop Jukebox software with the evaluation interface of the recommender system</figcaption></figure>
+
+<p>Here’s a video showing how it all works:</p>
+
+<figure class="embed"><iframe src="https://www.youtube.com/embed/voVwTvKvW5c?rel=0" title="BBC Desktop Jukebox evaluation trial (video)" loading="lazy" allowfullscreen allow="accelerometer; encrypted-media; picture-in-picture"></iframe><figcaption>BBC Desktop Jukebox evaluation trial (video)</figcaption></figure>
+
+<p>We also built recommendation systems using mood tags and audio-based mood estimation in collaboration with BBC R&amp;D. One such system used tagging by professionals typically entered by production music libraries.</p>
+
+<figure class="img"><img src="/images/mood-modeling-dark.svg" alt="M4 Mood models" /><figcaption>Developing tag-based mood models for production music.</figcaption></figure>
+
+<p>We ran a trial with this system comparing recommender systems employing different mood models. Our results suggested that <strong>a 5 dimensional mood model</strong> is necessary to explain most of the variation in users’ responses. We finally created a system that allows for leveraging high-quality curated tags in the process of creating machine learning models that estimate the mood of music from audio recordings.</p>
+
+<figure class="img"><img src="/images/m4-system-dark.svg" alt="M4 'Mood by Proxy' system" /><figcaption>M4 'Mood by Proxy' system</figcaption></figure>
+
+<p>The project triggered an entirely new line of research on mood-based recommendation for professional users and on comparing crowd-sourced vs. professional tagging systems and taking extra- and intra-musical information into account when developing audio-based mood estimation algorithms. This produced several conference and <a href="http://dx.doi.org/10.1109/TAFFC.2015.2462841" class="ext" target="_blank" rel="noopener">journal papers including one at IEEE Transactions on Affective Computing</a> (see more info about this on my <a href="/research/music-mood/">music&amp;mood research</a> page). See also for instance <a href="http://www.bbc.co.uk/rd/blog/2012-12-pickin-up-good-vibrations" class="ext" target="_blank" rel="noopener">this blog entry</a> by Chris Baume from the BBC.</p>
+
+<h2 id="funding">Funding</h2>
+
+<p>Technology Strategy Board (now Innovate UK), grant TS/J002283/1, with BBC Research &amp; Development and I Like Music as partners.</p>
+
+<h2 id="selected-publications">Selected Publications</h2>
+
+<p>Links to abstracts and further papers are on the <a href="/publications/">publications page</a> and the <a href="/research/music-mood/">music and mood</a> page.</p>
+
+<ul>
+  <li>Saari, P., Fazekas, G., Eerola, T., Barthet, M., Lartillot, O. and Sandler, M. (2016) “Genre-Adaptive Semantic Computing and Audio-Based Modelling for Music Mood Annotation”, <em>IEEE Transactions on Affective Computing (TAC)</em>, Vol. 7, No. 2, pp. 122-135. <a href="/files/papers/saari2015genreadaptive.pdf">PDF</a> <a href="https://doi.org/10.1109/TAFFC.2015.2462841" class="ext" target="_blank" rel="noopener">DOI</a></li>
+  <li>Barthet, M., Fazekas, G. and Sandler, M. (2013) “Music Emotion Recognition: From Content- to Context-Based Models”, <em>From Sounds to Music and Emotions: 9th International Symposium, CMMR 2012, London, UK, 19-22 June 2012, Revised Selected Papers</em>, Vol. 7900, pp. 228-252. <a href="/files/papers/barthet2013lncs-preprint.pdf">PDF</a> <a href="https://doi.org/10.1007/978-3-642-41248-6_13" class="ext" target="_blank" rel="noopener">DOI</a></li>
+  <li>Barthet, M., Marston, D., Baume, C., Fazekas, G. and Sandler, M. (2013) “Design and Evaluation of Semantic Mood Models for Music Recommendation Using Editorial Tags”, <em>14th International Society for Music Information Retrieval Conference (ISMIR), 4-8 Nov., Curitiba, Brazil</em>, pp. 421-426. <a href="/files/papers/barthet2013design.pdf">PDF</a></li>
+  <li>Saari, P., Eerola, T., Fazekas, G., Barthet, M., Lartillot, O. and Sandler, M. (2013) “The Role of Audio and Tags in Music Mood Prediction: a Study Using Semantic Layer Projection”, <em>14th International Society for Music Information Retrieval Conference (ISMIR), 4-8 Nov., Curitiba, Brazil</em>. <a href="/files/papers/saari2013the.pdf">PDF</a></li>
+  <li>Saari, P., Barthet, M., Fazekas, G., Eerola, T. and Sandler, M. (2013) “Semantic models of musical mood: Comparison between crowd-sourced and curated editorial tags”, <em>International Workshop on Affective Analysis in Multimedia (AAM) at the IEEE International Conference on Multimedia and Expo (ICME), 15-19 July, San Jose, CA, USA</em>. <a href="/files/papers/saari2013semantic.pdf">PDF</a> <a href="https://doi.org/10.1109/ICMEW.2013.6618436" class="ext" target="_blank" rel="noopener">DOI</a></li>
+  <li>Baume, C., Fazekas, G., Barthet, M., Marston, D. and Sandler, M. (2014) “Selection of audio features for music emotion recognition using production music”, <em>53rd AES International Conference on Semantic Audio, 26-29 Jan., London, UK</em>. <a href="/files/papers/baume2014selection.pdf">PDF</a></li>
+</ul>
+
+  </main>
+  <nav class="toc" aria-label="On this page"><p class="label">On this page</p><div class="toc-links"></div></nav>
+</div>
+</div>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div><p class="label">Contact</p><p><strong>George Fazekas</strong>, Reader in Semantic Audio<br>Centre for Digital Music, Queen Mary University of London, Mile End Road, London E1 4NS<br>george[dot]fazekas@qmul.ac.uk</p>
+</div>
+    <div><p class="label">Elsewhere</p><a href="https://orcid.org/0000-0003-2580-0007" class="ext" target="_blank" rel="noopener">ORCID</a><a href="https://www.linkedin.com/pub/george-fazekas/10/2bb/918" class="ext" target="_blank" rel="noopener">LinkedIn</a><a href="https://c4dm.eecs.qmul.ac.uk/" class="ext" target="_blank" rel="noopener">C4DM</a><a href="http://www.isophonics.net" class="ext" target="_blank" rel="noopener">Isophonics</a></div>
+  </div>
+  <p class="wrap copy">© 2014–2026 George Fazekas · Semantic Audio Lab, Centre for Digital Music · Queen Mary University of London</p>
+</footer>
+
+</body>
+</html>

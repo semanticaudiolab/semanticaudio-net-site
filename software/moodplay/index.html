@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head><script>document.documentElement.className+=" js"</script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Moodplay · George Fazekas</title>
+<meta name="description" content="Moodplay Interactive Experience using Semantic…">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="/images/favicon-venn-180.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/theme/assets/css/main.css?v=1797068351">
+<script defer src="/theme/assets/js/main.js?v=1797068351"></script>
+</head>
+<body class="layout-page page-software-moodplay" data-base="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="/"><span class="brand-mark">◐</span><span class="brand-text"><span class="brand-name">George Fazekas</span><span class="brand-lab">Semantic Audio Lab</span></span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main"><div class="nav-item">
+        <a href="/"><span class="home-icon" aria-hidden="true">⌂</span> Home</a></div><div class="nav-item has-menu">
+        <a href="/research/">Research</a><div class="menu"><div class="menu-col"><p class="side-title">Research areas</p><div class="menu-links"><a href="/research/semantic-audio/">Semantic Audio</a><a href="/research/generative-music/">Generative Music</a><a href="/research/assistive-music-making/">Assistive Music Making</a><a href="/research/neural-audio/">Neural Audio and Signal Processing</a><a href="/research/music-mood/">Music and Mood</a><a href="/research/ontology/">Ontologies and Knowledge Representation</a></div></div><div class="menu-col"><p class="side-title">Activities</p><div class="menu-links"><a href="/research/partnerships/">Industry Partnerships</a><a href="/research/service/">Service and Conference Organisation</a><a href="/research/conferences/">Talks and Panels</a><a href="/research/awards/">Awards and Prizes</a><a href="/research/phd-topics/">PhD Topics and Funding</a><a href="/people/">People</a></div></div><div class="menu-col"><p class="side-title">Projects</p><div class="menu-links"><a href="/research/projects/raeng-fellowship/">Knowledge-driven Deep Learning for Music Informatics</a><a href="/research/projects/aim-cdt/">AIM CDT</a><a href="/research/projects/smart-eq/">Smart EQ</a><a href="/research/projects/controllable-music-generation/">Controllable Music Generation</a><a href="/research/projects/beyond-supervised-learning/">Beyond Supervised Learning</a><a href="/research/projects/assistive-loop-generation/">Assistive Loop Generation</a><a href="/research/projects/intelligent-audio-editing/">Intelligent Audio Editing</a><a href="/research/projects/smart-channel-strip/">Smart Channel Strip</a></div><a class="menu-more" href="/research/#projects">All projects →</a></div></div></div><div class="nav-item">
+        <a href="/teaching/">Teaching</a></div><div class="nav-item">
+        <a href="/people/">People</a></div><div class="nav-item has-menu">
+        <a href="/software/" class="active" aria-current="page">Resources</a><div class="menu"><div class="menu-col"><p class="side-title">Software</p><div class="menu-links"><a href="/software/sv-in-the-daw/">Sonic Visualiser in the DAW</a><a href="/software/moodplay/" class="active" aria-current="page">Moodplay</a><a href="/software/moodconductor/">MoodConductor</a><a href="/software/sawa/">SAWA Framework</a><a href="/software/sawa-fe/">SAWA Feature Extractor</a><a href="/software/sawa-rec/">SAWA Recommender</a><a href="/software/tempest/">SAWA TempEst</a><a href="/software/semanticompressor/">SemantiCompressor</a><a href="/software/vampy/">VamPy: Vamp Plugins in Python</a><a href="/software/">Software overview</a></div></div><div class="menu-col"><p class="side-title">Datasets</p><div class="menu-links"><a href="/datasets/#wasabi-similarity" class="anchor">WASABI similarity graphs</a><a href="/datasets/#functional-episodes" class="anchor">Functional Episodes</a><a href="/datasets/#diffvox" class="anchor">DiffVox presets</a><a href="/datasets/#fme-24" class="anchor">FME-24</a><a href="/datasets/#muchomusic" class="anchor">MuChoMusic</a><a href="/datasets/#jazzvar" class="anchor">JAZZVAR</a><a href="/datasets/#song-describer" class="anchor">Song Describer</a><a href="/datasets/#gender-coded-sound" class="anchor">Gender-coded sound</a><a href="/datasets/">All datasets</a></div></div><div class="menu-col"><p class="side-title">Ontologies</p><div class="menu-links"><a href="/ontologies/#music-ontology" class="anchor">Music Ontology</a><a href="/ontologies/#audiocommons" class="anchor">AudioCommons Ontology</a><a href="/ontologies/#studio" class="anchor">Studio Ontology</a><a href="/ontologies/#multitrack" class="anchor">Multitrack Ontology</a><a href="/ontologies/#temperament" class="anchor">Temperament Ontology</a><a href="/ontologies/#audio-features" class="anchor">Audio Features Ontology</a><a href="/ontologies/#audio-effects" class="anchor">Audio Effects Ontology (AUFX-O)</a><a href="/ontologies/#calma" class="anchor">CALMA Vocabulary</a><a href="/ontologies/#mobile-audio" class="anchor">Mobile Audio Ontology</a><a href="/ontologies/#instrument-taxonomies" class="anchor">Musical Instrument Taxonomies</a><a href="/ontologies/">All ontologies</a></div></div></div></div><div class="nav-item">
+        <a href="/publications/">Publications</a></div><div class="nav-item">
+        <a href="/news/">News</a></div><div class="nav-item">
+        <a href="/about/">About</a></div></nav>
+  </div>
+</header>
+
+<div id="main"><div class="wrap page-grid with-side"><aside class="sidenav" aria-label="Section menu"><div class="side-block">
+    <p class="side-title">Resources</p>
+    <div class="side-links"><a href="/software/" data-inplace>Overview</a></div>
+  </div><div class="side-block">
+    <p class="side-title">Software Tools</p>
+    <div class="side-links"><a href="/software/sv-in-the-daw/" data-inplace>Sonic Visualiser in the DAW</a><a href="/software/moodplay/" data-inplace class="active" aria-current="page">Moodplay</a><a href="/software/moodconductor/" data-inplace>MoodConductor</a><a href="/software/sawa/" data-inplace>SAWA Framework</a><a href="/software/sawa-fe/" data-inplace>SAWA Feature Extractor</a><a href="/software/sawa-rec/" data-inplace>SAWA Recommender</a><a href="/software/tempest/" data-inplace>SAWA TempEst</a><a href="/software/semanticompressor/" data-inplace>SemantiCompressor</a><a href="/software/vampy/" data-inplace>VamPy: Vamp Plugins in Python</a></div>
+  </div><div class="side-block">
+    <p class="side-title">Datasets</p>
+    <div class="side-links"><a href="/datasets/" data-inplace>All datasets</a></div>
+  </div><div class="side-block">
+    <p class="side-title">Ontologies</p>
+    <div class="side-links"><a href="/ontologies/" data-inplace>All ontologies</a></div>
+  </div><div class="side-block">
+    <p class="side-title">Elsewhere</p>
+    <div class="side-links"><a href="https://grateful-dead-live.github.io/" class="ext" target="_blank" rel="noopener">Grateful Dead Live</a><a href="https://sonicvisualiser.org/" class="ext" target="_blank" rel="noopener">Sonic Visualiser</a><a href="https://sonicvisualiser.org/platform#daw" class="ext" target="_blank" rel="noopener">Sonic Visualiser DAW plugins (ARA)</a><a href="https://www.sonicvisualiser.org/tony/" class="ext" target="_blank" rel="noopener">Tony</a></div>
+  </div></aside>
+<main id="content" class="prose"><p class="crumbs"><a href="/">Home</a> / <a href="/software/">Resources</a></p><h1>Moodplay</h1><img class="lead-img" src="/images/moodplay-banner.jpg" alt=""><p>Moodplay Interactive Experience using Semantic Audio</p>
+
+<p>Combining my implementation of the <a href="/software/moodconductor/">MoodConductor system</a> with the research we’ve done collaboratively in the <a href="/research/projects/m4/">M4 project</a> with Mathieu Barthet, Pasi Saari and others, we developed an interactive system called MoodPlay to collectively control music and lighting effects expressing selected emotions. We explore how affective computing, artificial intelligence, semantic web and concatenative synthesis can be combined to provide new personalised musical experiences.</p>
+
+<figure class="img"><img src="/images/moodplay-snn.jpg" alt="Moodplay at the BBC" /><figcaption>MoodPlay at the BBC - Sound Now and Next</figcaption></figure>
+
+<h2 id="objectives">Objectives</h2>
+
+<p>Moodplay allows users to collectively select music and control lighting effects conveying their desired emotions. The system combines audio and semantic web technologies to provide personalised and interactive musical experiences. In order to vote for the music, participants can choose degree of energy and pleasantness (Arousal-Valence) on a 2D smart phone interface using our Mood Conductor web app.</p>
+
+<h2 id="data-modeling-and-implementation">Data modeling and implementation</h2>
+
+<p>The audio client queries mood coordinates and track metadata from a triple store using a SPARQL endpoint. The mood metadata is crowd-sourced from Last.FM tags and converted to Arousal-Valence coordinates using the <a href="http://ieeexplore.ieee.org/abstract/document/6618436/" class="ext" target="_blank" rel="noopener">Affective Circumplex Transform</a>.</p>
+
+<figure class="img"><img src="/images/moodplay-onto-dark.svg" alt="Moodplay ontology" /><figcaption>Moodplay Ontology Model</figcaption></figure>
+
+<p>The ontology allows bringing together editorial track metadata, mood metadata and file metadata needed for the implementation. A sample of the data expressed using the ontology model is shown below.</p>
+
+<div class="language-turtle highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="kd">@prefix</span><span class="w"> </span><span class="nn">mood:</span><span class="w"> </span><span class="nl">&lt;http://isophonics.net/content/mood-play/&gt;</span><span class="w"> </span><span class="p">.</span><span class="w">
+</span><span class="kd">@prefix</span><span class="w"> </span><span class="nn">mo:</span><span class="w"> </span><span class="nl">&lt;http://purl.org/ontology/mo/&gt;</span><span class="w"> </span><span class="p">.</span><span class="w">
+</span><span class="kd">@prefix</span><span class="w"> </span><span class="nn">muto:</span><span class="w"> </span><span class="nl">&lt;http://purl.org/muto/core#&gt;</span><span class="w"> </span><span class="p">.</span><span class="w">
+</span><span class="kd">@prefix</span><span class="w"> </span><span class="nn">rdfs:</span><span class="w"> </span><span class="nl">&lt;http://www.w3.org/2000/01/rdf-schema#&gt;</span><span class="w"> </span><span class="p">.</span><span class="w">
+
+</span><span class="nn">mood:</span><span class="n">lfm13628</span><span class="w"> </span><span class="k">a</span><span class="w"> </span><span class="nn">mo:</span><span class="n">Track</span><span class="w"> </span><span class="p">;</span><span class="w">
+    </span><span class="nn">mo:</span><span class="n">available_as</span><span class="w"> </span><span class="nn">mood:</span><span class="n">af13628</span><span class="w"> </span><span class="p">;</span><span class="w">
+    </span><span class="nn">mo:</span><span class="n">musicbrainz_guid
+</span><span class="w">        </span><span class="s">"55743cb9-46c0-4d45-96f4-f80ed9131450"</span><span class="w"> </span><span class="p">;</span><span class="w">
+    </span><span class="nn">mood:</span><span class="n">coordinates</span><span class="w"> </span><span class="nn">mood:</span><span class="n">actfold4-13628</span><span class="w"> </span><span class="p">;</span><span class="w">
+    </span><span class="nn">mood:</span><span class="n">ilm_id</span><span class="w"> </span><span class="s">"62400:14"</span><span class="w"> </span><span class="p">;</span><span class="w">
+    </span><span class="nn">mood:</span><span class="n">has_taggings</span><span class="w"> </span><span class="nn">mood:</span><span class="n">tagging_lfm13628_tag_darkgroove,
+</span><span class="w">        </span><span class="nn">mood:</span><span class="n">tagging_lfm13628_tag_spooky</span><span class="w"> </span><span class="p">;</span><span class="w">
+    </span><span class="nn">mood:</span><span class="n">lastfm_id</span><span class="w"> </span><span class="mi">13628</span><span class="w"> </span><span class="p">.</span><span class="w">
+
+</span><span class="nn">mood:</span><span class="n">af13628</span><span class="w"> </span><span class="k">a</span><span class="w"> </span><span class="nn">mo:</span><span class="n">AudioFile</span><span class="w"> </span><span class="p">;</span><span class="w">
+    </span><span class="nn">mood:</span><span class="n">filename</span><span class="w"> </span><span class="s">"62400-14.01.wav"</span><span class="w"> </span><span class="p">.</span><span class="w">
+
+</span><span class="nn">mood:</span><span class="n">actfold4-13628</span><span class="w"> </span><span class="k">a</span><span class="w"> </span><span class="nn">mood:</span><span class="n">Coordinates</span><span class="w"> </span><span class="p">;</span><span class="w">
+    </span><span class="nn">mood:</span><span class="n">arousal</span><span class="w"> </span><span class="mf">-0.7</span><span class="mi">44659578346668</span><span class="w"> </span><span class="p">;</span><span class="w">
+    </span><span class="nn">mood:</span><span class="n">configuration</span><span class="w"> </span><span class="nn">mood:</span><span class="n">actfold4</span><span class="w"> </span><span class="p">;</span><span class="w">
+    </span><span class="nn">mood:</span><span class="n">dominance</span><span class="w"> </span><span class="mf">0.1</span><span class="mi">48601591725518</span><span class="w"> </span><span class="p">;</span><span class="w">
+    </span><span class="nn">mood:</span><span class="n">valence</span><span class="w"> </span><span class="mf">-0.8</span><span class="mi">96364633037682</span><span class="w"> </span><span class="p">.</span><span class="w">
+
+</span><span class="nn">mood:</span><span class="n">actfold4</span><span class="w"> </span><span class="k">a</span><span class="w"> </span><span class="nn">mood:</span><span class="n">Configuration</span><span class="w"> </span><span class="p">;</span><span class="w">
+    </span><span class="nn">mood:</span><span class="n">reference</span><span class="w"> </span><span class="s">"actfold4"</span><span class="w"> </span><span class="p">.</span><span class="w">
+
+</span><span class="nn">mood:</span><span class="n">tagging_lfm13628_tag_darkgroove</span><span class="w"> </span><span class="k">a</span><span class="w"> </span><span class="nn">mood:</span><span class="n">TrackTagging</span><span class="w"> </span><span class="p">;</span><span class="w">
+    </span><span class="nn">mood:</span><span class="n">tag</span><span class="w"> </span><span class="nn">mood:</span><span class="n">tag_alternative_dark_groove</span><span class="w"> </span><span class="p">;</span><span class="w">
+    </span><span class="nn">mood:</span><span class="n">tagging_weight</span><span class="w"> </span><span class="mi">18</span><span class="w"> </span><span class="p">.</span><span class="w">
+
+</span><span class="nn">mood:</span><span class="n">tagging_lfm13628_tag_spooky</span><span class="w"> </span><span class="k">a</span><span class="w"> </span><span class="nn">mood:</span><span class="n">TrackTagging</span><span class="w"> </span><span class="p">;</span><span class="w">
+    </span><span class="nn">mood:</span><span class="n">tag</span><span class="w"> </span><span class="nn">mood:</span><span class="n">tag_spooky</span><span class="w"> </span><span class="p">;</span><span class="w">
+    </span><span class="nn">mood:</span><span class="n">tagging_weight</span><span class="w"> </span><span class="mi">18</span><span class="w"> </span><span class="p">.</span><span class="w">
+
+</span><span class="nn">mood:</span><span class="n">tag_spooky</span><span class="w"> </span><span class="k">a</span><span class="w"> </span><span class="nn">mood:</span><span class="n">LastFMTag</span><span class="w"> </span><span class="p">;</span><span class="w">
+    </span><span class="nn">rdfs:</span><span class="n">label</span><span class="w"> </span><span class="s">"spooky"</span><span class="w"> </span><span class="p">;</span><span class="w">
+    </span><span class="nn">mood:</span><span class="n">observations</span><span class="w"> </span><span class="mi">55</span><span class="w"> </span><span class="p">;</span><span class="w">
+    </span><span class="nn">mood:</span><span class="n">total_count</span><span class="w"> </span><span class="mi">775</span><span class="w"> </span><span class="p">.</span><span class="w">
+
+</span><span class="nn">mood:</span><span class="n">tag_darkgroove</span><span class="w"> </span><span class="k">a</span><span class="w"> </span><span class="nn">mood:</span><span class="n">LastFMTag</span><span class="w"> </span><span class="p">;</span><span class="w">
+    </span><span class="nn">rdfs:</span><span class="n">label</span><span class="w"> </span><span class="s">"dark groove"</span><span class="w"> </span><span class="p">;</span><span class="w">
+    </span><span class="nn">mood:</span><span class="n">observations</span><span class="w"> </span><span class="mi">3</span><span class="w"> </span><span class="p">;</span><span class="w">
+    </span><span class="nn">mood:</span><span class="n">total_count</span><span class="w"> </span><span class="mi">56</span><span class="w"> </span><span class="p">.</span><span class="w">
+</span></code></pre></div></div>
+
+<p><em>Moodplay data example that may be queried using SPARQL.</em></p>
+
+<p>These data are driving a semantic backend that forms part of a client-server model, consisting of several end-user clients accessible on their smart phones and three system clients responsible for audio playback, visualisation and light control.</p>
+
+<figure class="img"><img src="/images/moodplay-architecture-dark.svg" alt="Moodplay Architecture" /><figcaption>Moodplay Client-Server Architecture implemented in Python, with Web-based as well as Super Collider clients</figcaption></figure>
+
+<p>Besides the Mood Conductor system’s server backend, I implemented a method of sampling audio from a large collection such that the resulting subset is nearly uniformly distributed in the Arousal-Valence space as well as a method of emotion trajectory estimation using a <a href="https://www.slideshare.net/slideshow/embed_code/37423527" class="ext" target="_blank" rel="noopener">real-time clustering technique</a>.</p>
+
+<h2 id="installations-and-outcomes">Installations and Outcomes</h2>
+
+<p>The system has been trialled at the <a href="http://web.archive.org/web/20141016220204/http://www.techuk.org:80/insights/news/item/2185-digital-shoreditch-festival-2015-call-for-proposals" class="ext" target="_blank" rel="noopener">Digital Shoreditch Festival in 2015</a> as well as at the <a href="http://web.archive.org/web/20170705160846/http://www.bbc.co.uk:80/rd/events/sound2015" class="ext" target="_blank" rel="noopener">Sound Now and Next event at the BBC</a>. We conducted surveys for several days and at both events. Over 120 participants took part and assessed the system very favourably which triggered further research on <a href="http://hdl.handle.net/1853/54589" class="ext" target="_blank" rel="noopener">MyMoodplay a personalised mood-based playback system</a>.</p>
+
+<p><img src="/images/digish.png" alt="Digital Shoreditch" /></p>
+
+<figure class="img"><img src="/images/moodplay1.jpg" alt="Moodplay at DS15" /><figcaption>People play with MoodPlay at Digital Shoreditch 2015</figcaption></figure>
+
+<figure class="img"><img src="/images/moodplay2.jpg" alt="Moodplay at DS15" /><figcaption>Fighting over control :) at Digital Shoreditch 2015</figcaption></figure>
+
+<p>Here’s a video posted by Mathieu from our experience at Digital Shoreditch.</p>
+
+<figure class="embed"><iframe src="https://www.youtube.com/embed/O-qsvduPFlE?rel=0" title="Moodplay at Digital Shoreditch 2015 (video)" loading="lazy" allowfullscreen allow="accelerometer; encrypted-media; picture-in-picture"></iframe><figcaption>Moodplay at Digital Shoreditch 2015 (video)</figcaption></figure>
+
+<h2 id="mymoodplay">Mymoodplay</h2>
+
+<p>myMoodplay was spawned from the ideas of MoodPlay but it is focussing on personalisation. This was one of the interesting suggestions we got during exhibiting Moodplay at various places. myMoodplay is a web app that allows users to interactively discover music by selecting desired emotions. The application uses the Web Audio API, JavaScript animation for visualisation, linked data formats and affective computing technologies. We explore how artificial intelligence, the Semantic Web and audio synthesis can be combined to provide new personalised online musical experiences. Users can choose degrees of energy and pleasantness to shape the desired musical mood trajectory. Semantic Web technologies have been embedded in the system to query mood coordinates from a triple store using a SPARQL endpoint and to connect to external linked data sources for metadata.</p>
+
+<figure class="img"><img src="/images/moodplay-ui.jpg" alt="MyMoodplay interface" /><figcaption>MyMoodplay Web-based visualisation interface</figcaption></figure>
+
+<h2 id="selected-publications">Selected Publications</h2>
+
+<p>Here are a few of my publications related to this project. Links to PDFs and DOIs can be found on my <a href="/publications/">publications page</a>.</p>
+
+<p>Barthet, M., Fazekas, G., Allik, A., Sandler M. (2015) “Moodplay: an Interactive Mood-Based Musical Experience” in Proc. of the ACM Audio Mostly International Conference, 7-9 Oct. Thessaloniki, Greece.</p>
+
+<p>Allik, A., Fazekas G., Barthet, M., Sandler M. (2016) “Mymoodplay: an Interactive Mood-Based Music Discovery App” in Proc. of the 2nd Web Audio Conference (WAC), April 4–6, Atlanta, Georgia, USA.</p>
+
+<p>Barthet, M., Fazekas, G., Allik, A., Thalmann, F., Sandler M. (2016) “From Interactive to Adaptive Mood-Based Music Listening Experiences in Social or Personal Context”, Journal of the Audio Engineering Society Vol. 64, No. 9, pp. 673-682</p>
+
+<p>Fazekas, G., Barthet, M., Sandler, M. (2014) “Novel Methods in Facilitating Audience and Performer Interaction Using the Mood Conductor Framework” in Aramaki, M., Kronland-Martinet, R., Ystad, S. (Eds.) Sound Music and Motion, Lecture Notes In Computer Science (LNCS) Vol. 8905, Springer-Verlag, Heidelberg, Germany.</p>
+
+  </main>
+  <nav class="toc" aria-label="On this page"><p class="label">On this page</p><div class="toc-links"></div></nav>
+</div>
+</div>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div><p class="label">Contact</p><p><strong>George Fazekas</strong>, Reader in Semantic Audio<br>Centre for Digital Music, Queen Mary University of London, Mile End Road, London E1 4NS<br>george[dot]fazekas@qmul.ac.uk</p>
+</div>
+    <div><p class="label">Elsewhere</p><a href="https://orcid.org/0000-0003-2580-0007" class="ext" target="_blank" rel="noopener">ORCID</a><a href="https://www.linkedin.com/pub/george-fazekas/10/2bb/918" class="ext" target="_blank" rel="noopener">LinkedIn</a><a href="https://c4dm.eecs.qmul.ac.uk/" class="ext" target="_blank" rel="noopener">C4DM</a><a href="http://www.isophonics.net" class="ext" target="_blank" rel="noopener">Isophonics</a></div>
+  </div>
+  <p class="wrap copy">© 2014–2026 George Fazekas · Semantic Audio Lab, Centre for Digital Music · Queen Mary University of London</p>
+</footer>
+
+</body>
+</html>
