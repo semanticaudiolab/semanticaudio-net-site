@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 213 150" width="200" height="141" role="img" aria-label="Conceptualisation: light bulb with radiating dots">
+<g fill="none" stroke="#5aaedb" stroke-width="2.2" stroke-linecap="butt" stroke-linejoin="miter">
+<circle cx="106" cy="31" r="4.6"/>
+<circle cx="78" cy="42.5" r="4.6"/>
+<circle cx="134.5" cy="42.5" r="4.6"/>
+<circle cx="65" cy="65.5" r="4.6"/>
+<circle cx="147.5" cy="65.5" r="4.6"/>
+<circle cx="68" cy="84" r="4.6"/>
+<circle cx="144.5" cy="84" r="4.6"/>
+<path d="M90.2,99.4 A29.5,29.5 0 1 1 124.8,99.4"/>
+<path d="M96,104 L96,99.0 L96.0,96.0 A23.5,23.5 0 1 1 119.0,96.0 L119,99.0 L119,104"/>
+<line x1="92" y1="104" x2="123" y2="104"/>
+<line x1="92" y1="108.5" x2="123" y2="108.5"/>
+<line x1="92" y1="113" x2="123" y2="113"/>
+<line x1="92" y1="117.5" x2="123" y2="117.5"/>
+<path d="M96,104 L96,117.5 M119,104 L119,117.5"/>
+<rect x="102" y="117.5" width="11" height="6"/>
+</g>
+<g fill="#5aaedb">
+<rect x="104.9" y="68.4" width="2.2" height="2.2"/>
+<rect x="99.9" y="73.4" width="2.2" height="2.2"/>
+<rect x="104.9" y="73.4" width="2.2" height="2.2"/>
+<rect x="109.9" y="73.4" width="2.2" height="2.2"/>
+<rect x="104.9" y="78.4" width="2.2" height="2.2"/>
+</g></svg>

@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" role="img" aria-label="Audio Commons ecosystem. Content creators publish Creative Commons audio content through annotation tools to content providers (Jamendo, Freesound and others), each exposing the AC API. Creative Commons audio content enhanced with generated metadata flows through embeddable tools to content users such as videogame developers, music producers and sound designers. Content users negotiate licences for CC-BY-NC content with content creators through licensing procedures, and can become content creators by publishing derivative or new content. The AC Ontology Specification, the AC API Specification and embeddable tool developers support the annotation tools, the API and the embeddable tools.">
+<defs>
+<marker id="m-or" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#f0b67a"/></marker>
+<marker id="m-pu" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#c4a2ee"/></marker>
+<marker id="m-tan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#c9a27e"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#f08a3c"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 Z" fill="#f07a74"/></marker>
+</defs>
+<style>text{font-family:Inter,system-ui,-apple-system,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif;fill:#e9e7ef;text-anchor:middle} .w{fill:#ffffff} .b{font-weight:700} .t14{font-size:14px} .t13{font-size:13px} .t12{font-size:12px} .t11{font-size:11.5px} .grp{font-size:16px;font-weight:700;fill:#a3a1ad}</style>
+<path d="M692,146 Q500,-92 92,146" fill="none" stroke="#c9a27e" stroke-width="3" stroke-dasharray="3 4" marker-end="url(#m-tan)"/>
+<path d="M672,148 Q450,93 212,146" fill="none" stroke="#f0b67a" stroke-width="3" stroke-dasharray="3 4" marker-end="url(#m-or)"/>
+<text class="t13" x="212" y="20.5"><tspan font-weight="700">Content users</tspan> negotiate license for</text>
+<text class="t13" x="212" y="36.5">CC-BY-NC content with <tspan font-weight="700">content creators</tspan></text>
+<rect x="150" y="56" width="160" height="28" fill="#5a3a24" stroke="#d9a07a" stroke-width="2"/>
+<text class="t13 b" x="230" y="74.5">Licensing procedures</text>
+<text class="t13" x="445" y="84.5"><tspan font-weight="700">Content users</tspan> can become <tspan font-weight="700">content</tspan></text>
+<text class="t13" x="445" y="100.5"><tspan font-weight="700">creators</tspan> by publishing derivative or new content</text>
+<rect x="8" y="150.0" width="88" height="78.0" fill="#4e8f2f"/>
+<rect x="8" y="231.0" width="88" height="78.0" fill="#4e8f2f"/>
+<rect x="8" y="312.0" width="88" height="78.0" fill="#4e8f2f"/>
+<text class="t14 b w" x="52.0" y="177.5">Content</text>
+<text class="t14 b w" x="52.0" y="193.5">creator</text>
+<text class="t11 w" x="52.0" y="211.0">e.g., individual</text>
+<text class="t11 w" x="52.0" y="224.0">user</text>
+<text class="t14 b w" x="52.0" y="258.5">Content</text>
+<text class="t14 b w" x="52.0" y="274.5">creator</text>
+<text class="t11 w" x="52.0" y="292.0">e.g., sound fx</text>
+<text class="t11 w" x="52.0" y="305.0">producer</text>
+<text class="t14 b w" x="52.0" y="355.5">...</text>
+<rect x="100" y="150" width="82" height="240" fill="#1c1c23" stroke="#2e2e38" stroke-width="1"/>
+<text class="t11" x="141.0" y="165.5"><tspan font-weight="700">Creative</tspan></text>
+<text class="t11" x="141.0" y="178.5"><tspan font-weight="700">Commons</tspan></text>
+<text class="t11" x="141.0" y="191.5">audio content</text>
+<line x1="104" y1="206" x2="178" y2="198" stroke="#f0b67a" stroke-width="2.5" marker-end="url(#m-or)"/>
+<line x1="104" y1="214" x2="178" y2="258" stroke="#f0b67a" stroke-width="2.5" marker-end="url(#m-or)"/>
+<line x1="104" y1="278" x2="178" y2="278" stroke="#f0b67a" stroke-width="2.5" marker-end="url(#m-or)"/>
+<line x1="104" y1="352" x2="178" y2="356" stroke="#f0b67a" stroke-width="2.5" marker-end="url(#m-or)"/>
+<rect x="186" y="151" width="34" height="238" fill="#f08a3c" fill-opacity="0.16" stroke="#f08a3c" stroke-width="2"/>
+<rect x="186" y="151" width="34" height="238" fill="none" stroke="#f08a3c" stroke-width="2"/>
+<text class="t14 b" x="203.0" y="270.0" transform="rotate(-90 203.0 270.0)" dy="0.35em">Annotation tools</text>
+<rect x="224" y="150.0" width="134" height="78.0" fill="#1d6630"/>
+<rect x="358" y="150.0" width="26" height="78.0" fill="#8a52c6"/>
+<text class="t12 b w" x="371.0" y="189.0" transform="rotate(-90 371.0 189.0)" dy="0.35em">AC API</text>
+<rect x="224" y="231.0" width="134" height="78.0" fill="#1d6630"/>
+<rect x="358" y="231.0" width="26" height="78.0" fill="#8a52c6"/>
+<text class="t12 b w" x="371.0" y="270.0" transform="rotate(-90 371.0 270.0)" dy="0.35em">AC API</text>
+<rect x="224" y="312.0" width="134" height="78.0" fill="#1d6630"/>
+<rect x="358" y="312.0" width="26" height="78.0" fill="#8a52c6"/>
+<text class="t12 b w" x="371.0" y="351.0" transform="rotate(-90 371.0 351.0)" dy="0.35em">AC API</text>
+<text class="t12 w" x="291.0" y="184.0"><tspan font-weight="700"><tspan font-size="15px">Jamendo</tspan></tspan></text>
+<text class="t12 w" x="291.0" y="203.0">(music pieces)</text>
+<text class="t12 w" x="291.0" y="266.5"><tspan font-weight="700"><tspan font-size="15px">Freesound</tspan></tspan></text>
+<text class="t11 w" x="291.0" y="282.5">(music samples and</text>
+<text class="t11 w" x="291.0" y="296.5">non-musical content)</text>
+<text class="t14 b w" x="291.0" y="355.5">...</text>
+<rect x="388" y="150" width="138" height="240" fill="#1c1c23" stroke="#2e2e38" stroke-width="1"/>
+<text class="t11" x="457.0" y="166.8"><tspan font-weight="700">Creative Commons</tspan></text>
+<text class="t11" x="457.0" y="179.2">audio content</text>
+<text class="t11" x="457.0" y="191.8"><tspan font-weight="700">enhanced</tspan> with</text>
+<text class="t11" x="457.0" y="204.2">generated <tspan font-weight="700">metadata</tspan></text>
+<line x1="393" y1="222" x2="521" y2="210" stroke="#c4a2ee" stroke-width="2" marker-start="url(#m-pu)" marker-end="url(#m-pu)"/>
+<line x1="393" y1="262" x2="521" y2="222" stroke="#c4a2ee" stroke-width="2" marker-start="url(#m-pu)" marker-end="url(#m-pu)"/>
+<line x1="393" y1="250" x2="521" y2="250" stroke="#c4a2ee" stroke-width="2" marker-start="url(#m-pu)" marker-end="url(#m-pu)"/>
+<line x1="393" y1="276" x2="521" y2="345" stroke="#c4a2ee" stroke-width="2" marker-start="url(#m-pu)" marker-end="url(#m-pu)"/>
+<line x1="393" y1="328" x2="521" y2="232" stroke="#c4a2ee" stroke-width="2" marker-start="url(#m-pu)" marker-end="url(#m-pu)"/>
+<line x1="393" y1="344" x2="521" y2="300" stroke="#c4a2ee" stroke-width="2" marker-start="url(#m-pu)" marker-end="url(#m-pu)"/>
+<line x1="393" y1="362" x2="521" y2="378" stroke="#c4a2ee" stroke-width="2" marker-start="url(#m-pu)" marker-end="url(#m-pu)"/>
+<rect x="530" y="151" width="34" height="238" fill="#f07a74" fill-opacity="0.16"/>
+<rect x="530" y="151" width="34" height="238" fill="none" stroke="#f07a74" stroke-width="2"/>
+<text class="t14 b" x="547.0" y="270.0" transform="rotate(-90 547.0 270.0)" dy="0.35em">Embeddable tools</text>
+<rect x="568" y="150.0" width="184" height="57.75" fill="#b3311f"/>
+<text class="t14 b w" x="660.0" y="174.9">Videogame</text>
+<text class="t14 b w" x="660.0" y="191.9">developers</text>
+<rect x="568" y="210.75" width="184" height="57.75" fill="#b3311f"/>
+<text class="t14 b w" x="660.0" y="244.1">Music producers</text>
+<rect x="568" y="271.5" width="184" height="57.75" fill="#b3311f"/>
+<text class="t14 b w" x="660.0" y="304.9">Sound designers</text>
+<rect x="568" y="332.25" width="184" height="57.75" fill="#b3311f"/>
+<text class="t14 b w" x="660.0" y="365.6">...</text>
+<path d="M14,398 Q14,410.0 26.0,410.0 L83.0,410.0 Q95.0,410.0 95.0,422 Q95.0,410.0 107.0,410.0 L164.0,410.0 Q176,410.0 176,398" fill="none" stroke="#a3a1ad" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="grp" x="95" y="450.5">Content creators</text>
+<path d="M226,398 Q226,410.0 238.0,410.0 L279.0,410.0 Q291.0,410.0 291.0,422 Q291.0,410.0 303.0,410.0 L344.0,410.0 Q356,410.0 356,398" fill="none" stroke="#a3a1ad" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="grp" x="291" y="450.5">Content providers</text>
+<path d="M562,398 Q562,410.0 574.0,410.0 L643.0,410.0 Q655.0,410.0 655.0,422 Q655.0,410.0 667.0,410.0 L736.0,410.0 Q748,410.0 748,398" fill="none" stroke="#a3a1ad" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="grp" x="655" y="450.5">Content users</text>
+<line x1="203.0" y1="482" x2="203.0" y2="397" stroke="#f08a3c" stroke-width="2.5" stroke-dasharray="3 4" marker-end="url(#m-org)"/>
+<rect x="128.0" y="486" width="150" height="46" fill="#b4560c"/>
+<text class="t13 b w" x="203.0" y="505.5">AC Ontology</text>
+<text class="t13 b w" x="203.0" y="521.5">Specification</text>
+<line x1="431.0" y1="482" x2="431.0" y2="397" stroke="#c4a2ee" stroke-width="2.5" stroke-dasharray="3 4" marker-end="url(#m-pu)"/>
+<rect x="356.0" y="486" width="150" height="46" fill="#7d47b5"/>
+<text class="t13 b w" x="431.0" y="505.5">AC API</text>
+<text class="t13 b w" x="431.0" y="521.5">Specification</text>
+<line x1="547.0" y1="482" x2="547.0" y2="397" stroke="#f07a74" stroke-width="2.5" stroke-dasharray="3 4" marker-end="url(#m-red)"/>
+<rect x="517.0" y="486" width="150" height="46" fill="#c4423d"/>
+<text class="t13 b w" x="592.0" y="505.5">Embeddable tool</text>
+<text class="t13 b w" x="592.0" y="521.5">developers</text>
+</svg>

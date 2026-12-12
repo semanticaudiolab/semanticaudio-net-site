@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 422" width="740" height="422" role="img" aria-label="Dimensional mood modelling pipeline: Production Music Database (2398 mood tags) to Tag Cleaning (2060 unique tags) to Tag Stemming (1873 unique stems) to Term Frequency-based Stem Selection (453 stems, TF at least 100) to Stem Co-occurrences to Stem Dissimilarities to Multidimensional Scaling (MDS), giving the Dimensional Mood Model.">
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1,1 L9,5 L1,9 Z" fill="#a3a1ad" stroke="#a3a1ad" stroke-width="1.4" stroke-linejoin="round"/></marker>
+</defs>
+<style>text{font-family:Inter,system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#e9e7ef;text-anchor:middle} .b{font-weight:600} .m{fill:#a3a1ad} .l{text-anchor:start}</style>
+<path d="M19.5,18.8 V78.9 A93.7,9 0 0 0 207.0,78.9 V18.8" fill="#231f1a" stroke="#9e8e78" stroke-width="1.5"/>
+<ellipse cx="113.2" cy="18.8" rx="93.7" ry="9" fill="#231f1a" stroke="#9e8e78" stroke-width="1.5"/>
+<text x="113.2" y="49.1" font-size="14.5">Production Music</text>
+<text x="113.2" y="66.8" font-size="14.5">Database</text>
+<rect x="19.5" y="129.8" width="185.5" height="48.8" rx="6" fill="#231f1a" stroke="#9e8e78" stroke-width="1.5"/>
+<text x="112.3" y="159.5" font-size="14.5">Tag Cleaning</text>
+<rect x="19.5" y="234.3" width="185.5" height="48.8" rx="6" fill="#231f1a" stroke="#9e8e78" stroke-width="1.5"/>
+<text x="112.3" y="263.9" font-size="14.5">Tag Stemming</text>
+<rect x="19.5" y="341.7" width="185.5" height="68.3" rx="6" fill="#231f1a" stroke="#9e8e78" stroke-width="1.5"/>
+<text x="112.3" y="372.2" font-size="14.5">Term Frequency-based</text>
+<text x="112.3" y="389.9" font-size="14.5">Stem Selection</text>
+<rect x="538.9" y="351.5" width="185.5" height="48.8" rx="6" fill="#231f1a" stroke="#9e8e78" stroke-width="1.5"/>
+<text x="631.6" y="381.1" font-size="14.5">Stem Co-occurrences</text>
+<rect x="538.9" y="234.3" width="185.5" height="48.8" rx="6" fill="#231f1a" stroke="#9e8e78" stroke-width="1.5"/>
+<text x="631.6" y="263.9" font-size="14.5">Stem Dissimilarities</text>
+<rect x="538.9" y="119.1" width="185.5" height="62.5" rx="6" fill="#231f1a" stroke="#9e8e78" stroke-width="1.5"/>
+<text x="631.6" y="146.7" font-size="14.5">Multidimensional</text>
+<text x="631.6" y="164.4" font-size="14.5">Scaling (MDS)</text>
+<text x="631.6" y="49.8" font-size="16" class="b">Dimensional Mood Model</text>
+<path d="M113.2,87.9 L113.2,127.9" fill="none" stroke="#a3a1ad" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M113.2,178.7 L113.2,232.3" fill="none" stroke="#a3a1ad" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M113.2,283.1 L113.2,339.7" fill="none" stroke="#a3a1ad" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M205.0,375.9 L536.9,375.9" fill="none" stroke="#a3a1ad" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M631.6,351.5 L631.6,285.1" fill="none" stroke="#a3a1ad" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M631.6,234.3 L631.6,183.5" fill="none" stroke="#a3a1ad" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M631.6,119.1 L631.6,60.5" fill="none" stroke="#a3a1ad" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="126.9" y="112.3" font-size="13" class="m l">2398 mood tags</text>
+<text x="126.9" y="211.8" font-size="13" class="m l">2060 unique tags</text>
+<text x="126.9" y="317.3" font-size="13" class="m l">1873 unique stems</text>
+<text x="372.0" y="397.3" font-size="13" class="m">453 stems (TF ≥ 100)</text>
+</svg>

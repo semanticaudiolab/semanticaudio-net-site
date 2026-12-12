@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 706 467" width="706" height="467" role="img" aria-label="Semantic adaptive audio effect: multitrack audio input (track 1 to track n) feeds feature extractors, which write to a triple store; the adaptive audio effect queries and writes the triple store, takes GUI input, and produces multitrack audio output">
+<defs>
+<marker id="af" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1,1.5 L9,5 L1,8.5 Z" fill="#a3a1ad" stroke="#a3a1ad" stroke-width="1" stroke-linejoin="round"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1,1.5 L9,5 L1,8.5 Z" fill="#111114" stroke="#a3a1ad" stroke-width="1.3" stroke-linejoin="round"/></marker>
+</defs>
+<style>text{font-family:Inter,system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#e9e7ef;font-size:16px} .it{font-style:italic} .sm{font-size:13px;font-style:italic;fill:#a3a1ad} .c{text-anchor:middle} .r{text-anchor:end}</style>
+<rect x="54.1" y="15.8" width="156.8" height="81.9" rx="7" fill="#1c1c23" stroke="#8b8898" stroke-width="1.5"/>
+<text class="it c" x="132.5" y="52.1">Feature</text>
+<text class="it c" x="132.5" y="74.3">extractors</text>
+<rect x="263.5" y="17.0" width="193.0" height="46.8" rx="23.4" fill="#1c1c23" stroke="#8b8898" stroke-width="1.5"/>
+<text class="it c" x="360.1" y="46.9">Triple store</text>
+<rect x="189.8" y="177.3" width="278.5" height="189.5" rx="7" fill="#1c1c23" stroke="#8b8898" stroke-width="1.5"/>
+<text class="it c" x="329.1" y="277.9">Adaptive audio effect</text>
+<line x1="210.9" y1="41.6" x2="261.2" y2="41.6" stroke="#a3a1ad" stroke-width="1.5" marker-end="url(#af)"/>
+<line x1="313.9" y1="164.4" x2="313.9" y2="66.2" stroke="#a3a1ad" stroke-width="1.5" marker-end="url(#af)"/>
+<line x1="313.9" y1="77.9" x2="313.9" y2="175.0" stroke="#a3a1ad" stroke-width="1.5" marker-end="url(#ao)"/>
+<text class="r" x="302.2" y="130.5">Query</text>
+<line x1="415.6" y1="177.3" x2="415.6" y2="66.2" stroke="#a3a1ad" stroke-width="1.5" marker-end="url(#af)"/>
+<text x="423.8" y="130.5">Write</text>
+<line x1="103.3" y1="211.2" x2="103.3" y2="100.1" stroke="#a3a1ad" stroke-width="1.5" marker-end="url(#af)"/>
+<line x1="143.0" y1="211.2" x2="143.0" y2="100.1" stroke="#a3a1ad" stroke-width="1.5" marker-end="url(#af)"/>
+<line x1="110.3" y1="156.2" x2="138.4" y2="156.2" stroke="#a3a1ad" stroke-width="2" stroke-dasharray="2 3.5" stroke-linecap="round"/>
+<text x="12.0" y="220.6">Audio</text>
+<text x="12.0" y="242.8">input</text>
+<line x1="96.2" y1="249.8" x2="187.5" y2="249.8" stroke="#a3a1ad" stroke-width="1.5" marker-end="url(#af)"/>
+<text class="sm" x="103.3" y="239.3">track 1</text>
+<line x1="96.2" y1="290.8" x2="187.5" y2="290.8" stroke="#a3a1ad" stroke-width="1.5" marker-end="url(#af)"/>
+<text class="sm" x="103.3" y="310.7">track n</text>
+<line x1="133.7" y1="258.0" x2="133.7" y2="282.6" stroke="#a3a1ad" stroke-width="2" stroke-dasharray="1.5 4" stroke-linecap="round"/>
+<line x1="468.3" y1="249.8" x2="592.3" y2="249.8" stroke="#a3a1ad" stroke-width="1.5" marker-end="url(#af)"/>
+<text class="sm" x="508.1" y="239.3">track 1</text>
+<line x1="468.3" y1="290.8" x2="592.3" y2="290.8" stroke="#a3a1ad" stroke-width="1.5" marker-end="url(#af)"/>
+<text class="sm" x="508.1" y="310.7">track n</text>
+<line x1="544.4" y1="258.0" x2="544.4" y2="282.6" stroke="#a3a1ad" stroke-width="2" stroke-dasharray="1.5 4" stroke-linecap="round"/>
+<text x="600.5" y="255.7">Audio</text>
+<text x="600.5" y="296.6">output</text>
+<line x1="313.9" y1="452.3" x2="313.9" y2="369.2" stroke="#a3a1ad" stroke-width="1.5" marker-end="url(#af)"/>
+<text class="r" x="302.2" y="432.4">GUI input</text>
+</svg>

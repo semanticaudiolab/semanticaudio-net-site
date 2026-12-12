@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 738 404" width="738" height="404" role="img" aria-label="Venn diagram of Semantic Audio and the Semantic Web. Semantic Audio overlaps Audio Content Analysis and MIR, which contains Machine Learning and Signal Processing. Semantic Web overlaps Semantic Audio and Web Technologies; Linked Data, Web Ontologies, Knowledge Representation and Logic and Reasoning lie where Semantic Audio meets the Semantic Web; OWL and RDFS, RDF and URI lie in the Semantic Web, and URI and HTTP in Web Technologies.">
+<style>text{font-family:Inter,system-ui,-apple-system,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif;fill:#e9e7ef;text-anchor:middle;paint-order:stroke;stroke:#141418;stroke-opacity:0.6;stroke-width:3px;stroke-linejoin:round} .s{font-size:13.5px;font-weight:600} .b{font-size:17px;font-weight:700}</style>
+<ellipse cx="192.1" cy="136.0" rx="180.2" ry="128.0" fill="none" stroke="#c4c1cf" stroke-width="1.5"/>
+<ellipse cx="231.0" cy="205.9" rx="163.7" ry="124.1" fill="#e0645c" fill-opacity="0.34" stroke="#f19a94" stroke-width="1.5"/>
+<ellipse cx="268.0" cy="70.0" rx="60.1" ry="38.3" fill="#ffffff" fill-opacity="0.07" stroke="#c4c1cf" stroke-width="1.5"/>
+<ellipse cx="83.2" cy="163.7" rx="63.4" ry="35.0" fill="#ffffff" fill-opacity="0.07" stroke="#c4c1cf" stroke-width="1.5"/>
+<ellipse cx="493.7" cy="204.6" rx="180.2" ry="125.4" fill="#8f62e0" fill-opacity="0.42" stroke="#bca3f2" stroke-width="1.5"/>
+<ellipse cx="547.8" cy="265.3" rx="178.2" ry="124.1" fill="none" stroke="#c4c1cf" stroke-width="1.5"/>
+<ellipse cx="440.2" cy="127.4" rx="59.4" ry="36.3" fill="#e3d64a" fill-opacity="0.36" stroke="#efe78a" stroke-width="1.5"/>
+<ellipse cx="428.3" cy="184.8" rx="63.4" ry="33.0" fill="#e3d64a" fill-opacity="0.36" stroke="#efe78a" stroke-width="1.5"/>
+<ellipse cx="402.6" cy="238.9" rx="64.0" ry="35.6" fill="#ffffff" fill-opacity="0.07" stroke="#c4c1cf" stroke-width="1.5"/>
+<ellipse cx="350.5" cy="293.0" rx="58.7" ry="37.0" fill="#ffffff" fill-opacity="0.07" stroke="#c4c1cf" stroke-width="1.5"/>
+<ellipse cx="603.9" cy="171.6" rx="59.4" ry="36.3" fill="#ffffff" fill-opacity="0.07" stroke="#c4c1cf" stroke-width="1.5"/>
+<ellipse cx="607.2" cy="236.3" rx="60.7" ry="37.6" fill="#e3d64a" fill-opacity="0.36" stroke="#efe78a" stroke-width="1.5"/>
+<ellipse cx="557.7" cy="293.0" rx="59.4" ry="37.0" fill="#e3d64a" fill-opacity="0.36" stroke="#efe78a" stroke-width="1.5"/>
+<ellipse cx="479.2" cy="337.3" rx="60.1" ry="35.6" fill="#ffffff" fill-opacity="0.07" stroke="#c4c1cf" stroke-width="1.5"/>
+<text class="b" x="125.4" y="64.1">Audio Content</text>
+<text class="b" x="125.4" y="83.1">Analysis and MIR</text>
+<text class="s" x="268.0" y="66.7">Machine</text>
+<text class="s" x="268.0" y="83.2">Learning</text>
+<text class="s" x="83.2" y="163.1">Signal</text>
+<text class="s" x="83.2" y="179.6">Processing</text>
+<text class="b" x="241.6" y="201.4">Semantic</text>
+<text class="b" x="241.6" y="220.4">Audio</text>
+<text class="s" x="440.2" y="124.1">Linked</text>
+<text class="s" x="440.2" y="140.6">Data</text>
+<text class="s" x="428.3" y="178.9">Web</text>
+<text class="s" x="428.3" y="195.4">Ontologies</text>
+<text class="s" x="402.6" y="235.7">Knowledge</text>
+<text class="s" x="402.6" y="252.2">Repr.</text>
+<text class="s" x="350.5" y="289.8">Logic and</text>
+<text class="s" x="350.5" y="306.3">Reasoning</text>
+<text class="b" x="502.9" y="225.2">Semantic</text>
+<text class="b" x="502.9" y="244.2">Web</text>
+<text class="s" x="603.9" y="168.3">OWL &amp;</text>
+<text class="s" x="603.9" y="184.8">RDFS</text>
+<text class="s" x="607.2" y="241.3">RDF</text>
+<text class="s" x="557.7" y="298.0">URI</text>
+<text class="s" x="479.2" y="343.6">HTTP</text>
+<text class="b" x="597.3" y="340.0">Web</text>
+<text class="b" x="597.3" y="359.0">Technologies</text>
+</svg>
